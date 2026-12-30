@@ -10,8 +10,8 @@ Fixed before any new data. Push this file, `data/names.json` and the code first,
 
 | Choice | Answer | Date and time |
 |---|---|---|
-| Reports: 20 or 40 | | |
-| If 20 are done by the time in the plan, go on to 40? yes or no | | |
+| Reports: 20 or 40 | 20 | Dec 31, 2026, 4:47 AM IST |
+| If 20 are done by the time in the plan, go on to 40? yes or no | Yes, go on to 40 if the first 20 are marked by 3:30 PM IST on Dec 31 | Dec 31, 2026, 4:47 AM IST |
 
 The second is decided by the clock and never by the result. Don't run `tally` until marking is over ([why](math/04-SAMPLING.md#20-or-40-decided-by-the-clock)).
 
