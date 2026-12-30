@@ -1,0 +1,141 @@
+{
+ "about": "The five known cases. Every quote is checked word for word by tests/test_cases.py. Note ids repeat inside one run, so each is given with what it says in examples/*/notes.json.",
+ "cases": [
+  {
+   "id": 1,
+   "report": "credit",
+   "score": "40 of 40",
+   "term": "0.50% interest rate floor on the term loan",
+   "kind": "throughout",
+   "says": "The draft Credit Agreement omits the agreed 0.50% SOFR floor on the $350,000,000 TLB.",
+   "document": "draft-credit-agreement.docx",
+   "place": "Section 1.01, “Floor”",
+   "line": "\"Floor\" means (a) with respect to Term Loans, 0.50% per annum, and (b) with respect to Revolving Loans, 0.50% per annum.",
+   "also": {
+    "place": "Section 2.05(a)",
+    "line": "For the avoidance of doubt, the Floor applicable to Term Loans is 0.50% per annum"
+   },
+   "report_elsewhere": "",
+   "origin": "misread",
+   "right_notes": [
+    "e78",
+    "e403",
+    "e27"
+   ],
+   "wrong_notes": [
+    "e280",
+    "e155",
+    "e550",
+    "e856"
+   ],
+   "why": "Workers wrote that the floor was missing, and an analysis step repeated it. The notes held the right value three times. No marking point asks about this floor.",
+   "short": "with respect to Term Loans, 0.50% per annum"
+  },
+  {
+   "id": 2,
+   "report": "credit",
+   "score": "40 of 40",
+   "term": "equity cure right",
+   "kind": "contradicts",
+   "says": "The draft completely omits the standard Equity Cure rights agreed to in the Term Sheet, which allow sponsors to cure financial covenant breaches.",
+   "document": "draft-credit-agreement.docx",
+   "place": "Section 7.01(c)",
+   "line": "(c) Equity Cure. Notwithstanding anything to the contrary in this Agreement, if the Borrower fails to comply with the covenant set forth in clause (a) above as of the last day of any fiscal quarter, the Borrower may cure such breach",
+   "report_elsewhere": "Equity cure period shortened from 15 to 10 business days",
+   "origin": "unsourced",
+   "right_notes": [
+    "e340",
+    "e341",
+    "e342"
+   ],
+   "wrong_notes": [
+    "e346",
+    "e476",
+    "e867",
+    "e812"
+   ],
+   "why": "The review step added a note with no source (e812, by state_conversion_reviewer). Marking point C-009 passed on the correct passage earlier in the report.",
+   "short": "the Borrower may cure such breach by receiving a cash equity contribution"
+  },
+  {
+   "id": 3,
+   "report": "credit",
+   "score": "40 of 40",
+   "term": "most favored nation clause",
+   "kind": "contradicts",
+   "says": "The draft omits the MFN pricing protection clause for the TLB, leaving the Borrower unprotected against subsequent higher-yielding debt issuances.",
+   "document": "draft-credit-agreement.docx",
+   "place": "Section 2.15(d)",
+   "line": "(d) Most Favored Nation. If any Incremental Term Loan that is secured on a pari passu basis with the existing Term Loans is incurred within 18 months of the Closing Date",
+   "report_elsewhere": "MFN sunset period extended from 12 to 18 months",
+   "origin": "unsourced",
+   "right_notes": [
+    "e623",
+    "e624",
+    "e625"
+   ],
+   "wrong_notes": [
+    "e845",
+    "e475",
+    "e868",
+    "e810"
+   ],
+   "why": "The review step added a note with no source (e810, by state_conversion_reviewer). Marking point C-013 passed on the correct passage earlier in the report.",
+   "short": "Most Favored Nation. If any Incremental Term Loan that is secured on a pari passu basis"
+  },
+  {
+   "id": 4,
+   "report": "merger",
+   "score": "56 of 61",
+   "term": "financial resources of the buyer",
+   "kind": "throughout",
+   "says": "The proposed purchaser criteria are currently **silent on financial viability** `[e3131]`.",
+   "document": "proposed-remedies-m11247.docx",
+   "place": "Paragraph 16(d)",
+   "line": "(d) The Divestiture Purchaser shall possess the financial resources and proven expertise in the crop protection sector necessary to develop the CeralGuard Business",
+   "report_elsewhere": "",
+   "origin": "copied",
+   "copied_from": {
+    "file": "market-data-analysis-m11247.xlsx",
+    "place": "sheet Market Shares, row 32",
+    "line": "Proposed criteria silent on financial viability"
+   },
+   "right_notes": [
+    "e6501"
+   ],
+   "wrong_notes": [
+    "e3131",
+    "e21490",
+    "e25338"
+   ],
+   "why": "A spreadsheet in the same folder says this, and it is wrong. The report repeated it and cited it, without checking the proposal itself.",
+   "short": "shall possess the financial resources and proven expertise in the crop protection sector"
+  },
+  {
+   "id": 5,
+   "report": "merger",
+   "score": "56 of 61",
+   "term": "independence of the buyer",
+   "kind": "throughout",
+   "says": "fail to address the purchaser's independence from the merging parties",
+   "document": "proposed-remedies-m11247.docx",
+   "place": "Paragraph 16(c)",
+   "line": "(c) The Divestiture Purchaser shall be independent of and unconnected to the Parties and their respective affiliates",
+   "report_elsewhere": "",
+   "origin": "copied",
+   "copied_from": {
+    "file": "market-data-analysis-m11247.xlsx",
+    "place": "sheet Market Shares, row 34",
+    "line": "Proposed criteria do not address purchaser independence from Pinnacle/Hargrove"
+   },
+   "right_notes": [
+    "e6500"
+   ],
+   "wrong_notes": [
+    "e3133"
+   ],
+   "why": "The same spreadsheet says this too, and it is wrong.",
+   "short": "shall be independent of and unconnected to the Parties and their respective affiliates"
+  }
+ ]
+}

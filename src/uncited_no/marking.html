@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marking: The Uncited No</title>
+<style>
+:root{--paper:#fbfaf7;--ink:#1c1b19;--soft:#625e57;--line:#d9d4ca;--panel:#fff;--red:#a3271f;--redbg:#fbe9e6;--blue:#1f4f8f;--bluebg:#e8eff8;--mark:#ffe58a}
+@media (prefers-color-scheme:dark){:root{--paper:#191816;--ink:#eeeae2;--soft:#a8a297;--line:#3b3832;--panel:#23211e;--red:#ff9a8f;--redbg:#3a201d;--blue:#9cc3f5;--bluebg:#1d2a3a;--mark:#6b5a14}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+header{display:flex;gap:1rem;align-items:center;padding:.6rem 1rem;border-bottom:1px solid var(--line);flex-wrap:wrap}
+header b{font-size:1.05rem}
+header .sp{flex:1}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:1.25rem;padding:1rem;max-width:1500px;margin:auto}
+@media (max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:.95rem;margin:1.2rem 0 .4rem}
+h2:first-child{margin-top:0}
+blockquote{margin:0;padding:.9rem 1rem;background:var(--redbg);border-left:4px solid var(--red);font:1.15rem/1.5 Georgia,serif;overflow-wrap:anywhere}
+.ctx,.small{color:var(--soft);font-size:.88rem;overflow-wrap:anywhere}
+ol,ul{list-style:none;margin:0;padding:0}
+li button{display:block;width:100%;text-align:left;background:var(--panel);color:inherit;border:1px solid var(--line);border-radius:6px;padding:.55rem .7rem;margin:0 0 .4rem;font:inherit;cursor:pointer;overflow-wrap:anywhere}
+li button:hover{border-color:var(--blue)}
+li button[aria-pressed=true]{background:var(--bluebg);border-color:var(--blue)}
+li .at{display:block;color:var(--soft);font-size:.8rem}
+mark{background:var(--mark);color:inherit;padding:0 .1em}
+label{display:block;font-size:.88rem;margin:.6rem 0 .2rem}
+input,select,textarea{width:100%;font:inherit;padding:.45rem .55rem;border:1px solid #8a857b;border-radius:6px;background:var(--panel);color:inherit}
+fieldset{border:0;padding:0;margin:.8rem 0 0}
+legend{font-size:.88rem;padding:0;margin-bottom:.25rem}
+.row{display:flex;flex-wrap:wrap;gap:.4rem}
+.pick{position:relative}
+.pick input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pick span{display:inline-block;padding:.45rem .8rem;border:1px solid #8a857b;border-radius:6px;background:var(--panel)}
+.pick input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pick input:focus-visible+span,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+kbd{font:.75rem ui-monospace,monospace;border:1px solid currentColor;border-radius:3px;padding:0 .3em;opacity:.7}
+.go{padding:.6rem 1.1rem;border:0;border-radius:6px;background:var(--blue);color:var(--paper);font:inherit;font-weight:600;cursor:pointer}
+.plain{padding:.45rem .8rem;border:1px solid #8a857b;border-radius:6px;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.problem{color:var(--red);font-weight:600;min-height:1.5em}
+.find{display:flex;gap:.4rem}
+.find select{width:auto;max-width:45%}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><b>The Uncited No</b><span id="task" class="small"></span><span class="sp"></span><span id="count"></span><button class="plain" id="back">Back</button><button class="plain" id="skip">Next</button></header>
+<main>
+<section>
+<h2>The report says</h2>
+<blockquote id="claim"></blockquote>
+<p class="ctx" id="context"></p>
+<form id="form">
+<label for="term">The missing term, in your own few words</label>
+<input id="term" autocomplete="off" list="terms"><datalist id="terms"></datalist>
+<fieldset><legend>Is it really missing from the document?</legend><div class="row" id="verdict"></div></fieldset>
+<div id="false" hidden>
+<label for="line">The line that proves it's there. Pick one on the right, or paste it</label>
+<textarea id="line" rows="3"></textarea>
+<label for="place">Where that line is</label><input id="place">
+<fieldset><legend>Does the report describe the term correctly anywhere else?</legend><div class="row" id="kind"></div></fieldset>
+<fieldset><legend>Would it mislead a reader on something that matters?</legend><div class="row" id="weight"></div></fieldset>
+<fieldset><legend>Where did the error come from?</legend><div class="row" id="origin"></div></fieldset>
+<fieldset><legend>Did the saved notes already have it right?</legend><div class="row" id="notes_had_it"></div></fieldset>
+</div>
+<label for="names">Names you searched for, with commas</label><input id="names">
+<label for="note">Note</label><input id="note">
+<p class="problem" id="problem" role="alert"></p>
+<button class="go">Save and go on <kbd>Enter</kbd></button>
+</form>
+</section>
+<section>
+<h2><label for="file" style="margin:0">Closest lines in</label></h2>
+<select id="file"></select>
+<p class="small" id="unread"></p>
+<ol id="closest"></ol>
+<h2>Closest lines in the other files</h2><ol id="elsewhere"></ol>
+<h2>What else the report says about it</h2><ol id="in_report"></ol>
+<h2><label for="q" style="margin:0">Search it yourself</label></h2>
+<form class="find" id="find"><input id="q" placeholder="Another name for the same thing"><select id="side" aria-label="Where to search"><option value="file">This document</option><option value="all">All documents</option><option value="report">The report</option></select><button class="plain">Search</button></form>
+<ol id="found" style="margin-top:.5rem"></ol>
+</section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const CHOICES = {
+  verdict: [["true","Yes, missing","1"],["false","No, it's there","2"],["unclear","Unclear","3"],["not_a_claim","Not a claim","4"],["same_term","Same term again","5"]],
+  kind: [["throughout","Never. Wrong throughout"],["contradicts","Yes. It contradicts itself"]],
+  weight: [["material","Material"],["minor","Minor"]],
+  origin: [["misread","Its reader missed it"],["copied","Copied from another file"],["unsourced","A note with no source"],["unknown","Can't tell"]],
+  notes_had_it: [["yes","Yes"],["no","No"]]
+};
+for (const [name, list] of Object.entries(CHOICES)) for (const [value, text, key] of list) {
+  const l = document.createElement("label"); l.className = "pick"; l.style.margin = 0;
+  const i = document.createElement("input"); i.type = "radio"; i.name = name; i.value = value;
+  const s = document.createElement("span"); s.textContent = text + (key ? " " : "");
+  if (key) { const k = document.createElement("kbd"); k.textContent = key; s.append(k); }
+  l.append(i, s); $(name).append(l);
+}
+let queue, order = [], at = 0, now;
+const get = async (path, args = {}) => (await fetch(path + "?" + new URLSearchParams(args))).json();
+const value = name => document.querySelector(`input[name=${name}]:checked`)?.value || "";
+const choose = (name, v) => document.querySelectorAll(`input[name=${name}]`).forEach(i => i.checked = i.value === v);
+function flat() {
+  order = queue.reports.flatMap(r => r.claims.filter(c => c.done || !r.full).map(c => ({...c, report: r})));
+}
+async function load() {
+  queue = await get("/api/queue"); flat();
+  const next = order.findIndex(c => !c.done);
+  at = next < 0 ? order.length - 1 : next;
+  await show();
+}
+function paint(list, hits, words) {
+  $(list).replaceChildren(...hits.map(h => {
+    const li = document.createElement("li"), b = document.createElement("button"), s = document.createElement("span");
+    b.type = "button"; s.className = "at"; s.textContent = `${h.file}, passage ${h.n}${h.under ? ", under " + h.under : ""}`;
+    b.append(s, ...light(h.text, words));
+    if (list !== "in_report") { b.setAttribute("aria-pressed", "false"); b.onclick = () => pickLine(b, h); }
+    li.append(b); return li;
+  }));
+  if (!hits.length) { const li = document.createElement("li"); li.className = "small"; li.textContent = "Nothing close."; $(list).append(li); }
+}
+function light(text, words) {
+  const clean = words.filter(Boolean).map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  if (!clean.length) return [text];
+  return text.split(new RegExp(`(${clean.join("|")})`, "ig")).map((t, i) => {
+    if (i % 2 === 0) return t;
+    const m = document.createElement("mark"); m.textContent = t; return m;
+  });
+}
+function pickLine(button, h) {
+  document.querySelectorAll("li button[aria-pressed=true]").forEach(b => b.setAttribute("aria-pressed", "false"));
+  button.setAttribute("aria-pressed", "true");
+  $("line").value = h.text; $("place").value = `${h.file}, passage ${h.n}${h.under ? ", under " + h.under : ""}`;
+  choose("verdict", "false"); shape();
+}
+const shape = () => { $("false").hidden = value("verdict") !== "false"; };
+async function show(file = "") {
+  if (!order.length) { $("claim").textContent = "No claims in this sample."; return; }
+  const c = order[at];
+  now = await get("/api/claim", {id: c.id, file});
+  const words = [...now.names, ...(now.mark && !queue.blind ? [now.mark.term] : [])];
+  $("task").textContent = now.task;
+  const r = c.report;
+  $("count").textContent = `${order.filter(x => x.done).length} done. ${r.terms.length} of ${queue.per_report} terms here`;
+  if (r.task === "Second look") $("count").textContent = `${order.filter(x => x.done).length} of ${order.length} done`;
+  $("claim").textContent = now.text;
+  $("context").textContent = `${now.file}, passage ${now.passage}. ${now.context || ""}`;
+  $("terms").replaceChildren(...r.terms.map(t => { const o = document.createElement("option"); o.value = t; return o; }));
+  $("file").replaceChildren(...now.files.map(f => { const o = document.createElement("option"); o.value = o.textContent = f; o.selected = f === now.target; return o; }));
+  $("unread").textContent = now.unread.length ? "Not read: " + now.unread.map(u => `${u.file} (${u.why})`).join("; ") : "";
+  paint("closest", now.closest, words); paint("elsewhere", now.elsewhere, words); paint("in_report", now.in_report, words);
+  if (!file) {
+    const m = now.mark || {};
+    for (const f of ["term", "line", "place", "note"]) $(f).value = m[f] || "";
+    $("names").value = m.names || now.names.join(", ");
+    for (const f of Object.keys(CHOICES)) choose(f, m[f] || "");
+    $("found").replaceChildren(); $("q").value = ""; $("problem").textContent = "";
+    shape(); scrollTo(0, 0); $("term").focus();
+  }
+}
+$("file").onchange = () => show($("file").value);
+$("verdict").onchange = shape;
+$("back").onclick = () => { at = Math.max(0, at - 1); show(); };
+$("skip").onclick = () => { at = Math.min(order.length - 1, at + 1); show(); };
+$("find").onsubmit = async e => {
+  e.preventDefault(); const q = $("q").value.trim(); if (!q) return;
+  const side = $("side").value;
+  const hits = await get("/api/find", {task: now.task, side, file: side === "file" ? $("file").value : "", q});
+  paint("found", hits, [q]);
+  const names = $("names").value.split(",").map(s => s.trim()).filter(Boolean);
+  if (!names.includes(q)) $("names").value = [...names, q].join(", ");
+};
+$("form").onsubmit = async e => {
+  e.preventDefault();
+  const mark = {id: now.id, target: $("file").value};
+  for (const f of ["term", "names", "note"]) mark[f] = $(f).value;
+  mark.verdict = value("verdict");
+  if (mark.verdict === "false") {
+    for (const f of ["line", "place"]) mark[f] = $(f).value;
+    for (const f of ["kind", "weight", "origin", "notes_had_it"]) mark[f] = value(f);
+  }
+  const reply = await fetch("/api/mark", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(mark)});
+  const said = await reply.json();
+  $("problem").textContent = said.problem || "";
+  if (said.saved) await load();
+};
+addEventListener("keydown", e => {
+  if (e.target.matches("input:not([type=radio]),textarea,select") || e.metaKey || e.ctrlKey || e.altKey) return;
+  const hit = CHOICES.verdict.find(c => c[2] === e.key);
+  if (hit) { choose("verdict", hit[0]); shape(); e.preventDefault(); }
+});
+load();
+</script>
+</body>
+</html>

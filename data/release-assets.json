@@ -1,0 +1,146 @@
+{
+ "about": "Files in release v2.0 of dl1683/irys-stateful-swarms, with the sizes and SHA-256 that GitHub showed when the page was read (stored copy of 17 Oct 2026). The files themselves were not downloaded when this was written.",
+ "release": "https://github.com/dl1683/irys-stateful-swarms/releases/tag/v2.0",
+ "assets": [
+  {
+   "name": "antitrust-competition.zip",
+   "size": "4.37 MB",
+   "sha256": "efc0a26532b9735f9e1922325752dacda7008f3794355d348cbb86c4d958f7de"
+  },
+  {
+   "name": "arbitration-international-dispute-resolution.zip",
+   "size": "3.32 MB",
+   "sha256": "bfbf22e5543c37477ee69cc43c48bd589eac1c43c2e4e9989fbb9c2320ec8d49"
+  },
+  {
+   "name": "banking-finance.zip",
+   "size": "4.08 MB",
+   "sha256": "4a04fc3fb044c7f943865f12f34ad7657bb601d0346a5503f9f5b475d84185c8"
+  },
+  {
+   "name": "bankruptcy-restructuring.zip",
+   "size": "5.45 MB",
+   "sha256": "14d2348f514bcfe5b4f5f2dbf3b4da0339596d0eb52cb0df3950ddf21c73d3d6"
+  },
+  {
+   "name": "capital-markets.zip",
+   "size": "4.65 MB",
+   "sha256": "44d5a5e588ece97d6362d90f6c472ad22b46dc23a04536fdc1ccdbfdd5c0203f"
+  },
+  {
+   "name": "contracts.zip",
+   "size": "79.3 MB",
+   "sha256": "c92b48831850ed22ee32a16bb0a393471d60033fe2139811e6055beccc3b5217"
+  },
+  {
+   "name": "corporate-governance.zip",
+   "size": "12.7 MB",
+   "sha256": "35a324b703fff493af8c5a529b3518aef8caec46fe40e2d63d0ae17ef4d9b314"
+  },
+  {
+   "name": "corporate-ma.zip",
+   "size": "22.9 MB",
+   "sha256": "6fc6f40ffadec6b07c4d31ea763ab5d116127f36949443b39b9bdecdcaa98fe2"
+  },
+  {
+   "name": "data-privacy-cybersecurity.zip",
+   "size": "6.32 MB",
+   "sha256": "06780c199f14414b9afff13c3bbaf83e081a7f55a84eadff256f4994035334e9"
+  },
+  {
+   "name": "diligence.zip",
+   "size": "2.48 MB",
+   "sha256": "0182d812d979f2720674d008eef58a35a24fd978b2de736d5ea734212819f9e6"
+  },
+  {
+   "name": "emerging-companies-venture-capital.zip",
+   "size": "6.21 MB",
+   "sha256": "81030d62ca1e4a3f494714b7e55c419e4db294cab15a62cf0a43c12b59e2b207"
+  },
+  {
+   "name": "employment-labor.zip",
+   "size": "4.23 MB",
+   "sha256": "4adb1341e886624c7db53883361b266247aeb0a651446f1e47824b51b1d339da"
+  },
+  {
+   "name": "energy-natural-resources.zip",
+   "size": "5.76 MB",
+   "sha256": "fec7a66528985b7a4e416daf5076d873659dde3a865fc00eead9734b4ccd3381"
+  },
+  {
+   "name": "environmental-esg.zip",
+   "size": "5.6 MB",
+   "sha256": "fff20fa9b6c316f231a228efd43aa9a122b6353fcb6bbd100ca48ad1dfd5968f"
+  },
+  {
+   "name": "firm-knowledge.zip",
+   "size": "30.1 MB",
+   "sha256": "226104c3cfe84e2bacd87754cd143538395de4e86951777e9477c706496c99f9"
+  },
+  {
+   "name": "funds-asset-management.zip",
+   "size": "15 MB",
+   "sha256": "5f710e6c23643a2b64067edc0f21381f5bcca3380bde0ef486db586d6663a69a"
+  },
+  {
+   "name": "healthcare-life-sciences.zip",
+   "size": "6.77 MB",
+   "sha256": "657a96a6bf5b831d53930540ecedf6dbf0223f98d6fa577e0eb1d79b48c12e64"
+  },
+  {
+   "name": "immigration.zip",
+   "size": "2.75 MB",
+   "sha256": "952902a3a0dfe6dd52d8e3898bf6107df08e9c988944b133b173401e449d5088"
+  },
+  {
+   "name": "insurance.zip",
+   "size": "3.45 MB",
+   "sha256": "26465e4cd9fba9a412b11d676522309be1189dbf64e0451212f58a04ce4cfec2"
+  },
+  {
+   "name": "intellectual-property.zip",
+   "size": "19.4 MB",
+   "sha256": "39691f79073619575333d743a42afd99847a3d370df20ada557d4e59bc23ab22"
+  },
+  {
+   "name": "international-trade-sanctions.zip",
+   "size": "4.85 MB",
+   "sha256": "834e0b21f7a10aaa58ed16641a57efec70c6672413490979ac3363b4c9a8983e"
+  },
+  {
+   "name": "litigation-dispute-resolution.zip",
+   "size": "5.96 MB",
+   "sha256": "0700eb7b257b7c67282e78be7eb98282c2956fccad34bc9d6da6e7016bedb41e"
+  },
+  {
+   "name": "real-estate.zip",
+   "size": "6.5 MB",
+   "sha256": "f132e695c90be651936d1e7810e3ce4e44cc74c4d6a7b70544f12b78855f5a1e"
+  },
+  {
+   "name": "release_manifest.json",
+   "size": "3.88 KB",
+   "sha256": "da43ad779222643605f6a0edbc52543949a93c2fb7a3241ce4fb58a6daec74d8"
+  },
+  {
+   "name": "structured-finance-securitization.zip",
+   "size": "4.07 MB",
+   "sha256": "142f33689149d3996e417111acb2ce8d8f13553a3896925b2c19519801112fa2"
+  },
+  {
+   "name": "tax.zip",
+   "size": "3.9 MB",
+   "sha256": "84ac315db6997d293cdbb657a894b70303d1d1bf1a773e145548cd91dfd1741f"
+  },
+  {
+   "name": "trusts-estates-private-client.zip",
+   "size": "8.64 MB",
+   "sha256": "58d51ee99a268d4ba0e0d295ccbafb40354ac81a066729a849198dfa408583a5"
+  },
+  {
+   "name": "white-collar-defense-investigations.zip",
+   "size": "2.46 MB",
+   "sha256": "d21ae29199838d845db38897461ac786d224ac6e785010780104fec295d424f1"
+  }
+ ]
+}

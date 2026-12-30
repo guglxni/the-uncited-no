@@ -1,0 +1,16 @@
+{
+  "about": "Things only you know. Fill each null, then run: uv run uncited-no paper pdf. If you cut the test of AI tools, set tools_tested and tools_result to \"skip\".",
+  "author": "Aaryan",
+  "published": null,
+  "repo": "https://github.com/guglxni/the-uncited-no",
+  "told_irys": null,
+  "marked_by": "one person, with no legal training",
+  "minutes_per_claim": null,
+  "tools_used": null,
+  "worked_well": null,
+  "worked_badly": null,
+  "tools_result": null,
+  "new_false_stopped": null,
+  "checked_every_claim_myself": null,
+  "tools_tested": null
+}

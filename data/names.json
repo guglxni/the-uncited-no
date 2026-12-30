@@ -1,0 +1,30 @@
+{
+  "about": "Different names for the same thing. When a claim uses one, the tool also searches for the others. Add a group when you find a new one while marking, and commit it.",
+  "groups": [
+    ["interest rate floor", "SOFR floor", "benchmark floor", "interest floor", "Floor"],
+    ["equity cure", "cure right", "cure rights", "specified equity contribution"],
+    ["most favored nation", "most favoured nation", "MFN"],
+    ["change of control", "change in control"],
+    ["limitation of liability", "liability cap", "cap on liability", "aggregate liability"],
+    ["indemnification", "indemnity", "hold harmless"],
+    ["governing law", "choice of law"],
+    ["termination for convenience", "terminate without cause", "terminate for any reason"],
+    ["force majeure", "act of God"],
+    ["non-compete", "covenant not to compete", "restrictive covenant"],
+    ["non-solicitation", "non-solicit", "no-hire"],
+    ["survival period", "survive the Closing", "survive Closing"],
+    ["escrow", "holdback"],
+    ["earnout", "earn-out", "contingent consideration"],
+    ["material adverse effect", "material adverse change", "MAE", "MAC"],
+    ["right of first refusal", "ROFR", "right of first offer", "ROFO"],
+    ["work made for hire", "work for hire", "assignment of inventions"],
+    ["disqualified lenders", "disqualified institutions"],
+    ["financial viability", "financial resources", "financial capability", "financially viable"],
+    ["independence", "independent of", "unconnected to", "no pre-existing"],
+    ["delayed draw", "delayed-draw", "DDTL"],
+    ["Dutch auction", "discounted prepayment", "loan buyback"],
+    ["judgment currency", "currency indemnity"],
+    ["maturity extension", "extension offer", "amend and extend"],
+    ["add-back", "addback", "cost savings", "synergies"]
+  ]
+}

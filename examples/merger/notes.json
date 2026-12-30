@@ -1,0 +1,390 @@
+{
+ "about": "The notes that use a term from the known cases, cut from examples/compare-merger-remedies/swarm/blackboard_iter_12_final.json in dl1683/irys-stateful-swarms at df4904836f9132288ecc110192798d59ab00f943 (MIT). Wording unchanged.",
+ "whole_file": {
+  "notes": 582,
+  "by_type": {
+   "strategy": {
+    "notes": 22,
+    "no_source": 8
+   },
+   "observation": {
+    "notes": 316,
+    "no_source": 0
+   },
+   "analysis": {
+    "notes": 143,
+    "no_source": 12
+   },
+   "calculation": {
+    "notes": 47,
+    "no_source": 0
+   },
+   "gap": {
+    "notes": 54,
+    "no_source": 8
+   }
+  }
+ },
+ "entries": [
+  {
+   "id": "e3131",
+   "type": "observation",
+   "content": "Proposed remedies criteria are silent on financial viability; M.10234 set a 5-year benchmark for financial resources to operate divested business.",
+   "source": {
+    "document": "market-data-analysis-m11247.xlsx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_market-data-analysis",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e3133",
+   "type": "analysis",
+   "content": "Proposed criteria do not address purchaser independence from Pinnacle Crop Sciences or Hargrove Capital Partners; potential for coordinated behavior if purchaser has ongoing supply dependency.",
+   "source": {
+    "document": "market-data-analysis-m11247.xlsx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_market-data-analysis",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.8500000000000001
+  },
+  {
+   "id": "e2505",
+   "type": "observation",
+   "content": "The Commission raised concerns regarding the independence of Stonebridge Advisory Partners as the proposed monitoring trustee (Remedy D) due to a 2023 market study performed for AgriVantage Holdings GmbH, citing the precedent in Case M.9876 (Terrano/Fieldmark, 2021) which requires 'no prior relationship with either merging party'.",
+   "source": {
+    "document": "partner-strategy-email.eml",
+    "section": "Full Document",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_partner-strategy-ema",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e2491",
+   "type": "observation",
+   "content": "Purchaser criterion 2 for Case M.10234: Financial resources to operate the divested business for at least five years without financial dependency on the merged entity.",
+   "source": {
+    "document": "precedent-m10234-verdana-agrastar.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_precedent-m10234-ver",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e2492",
+   "type": "observation",
+   "content": "Purchaser criterion 3 for Case M.10234: No pre-existing competition concerns (prima non nocere).",
+   "source": {
+    "document": "precedent-m10234-verdana-agrastar.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_precedent-m10234-ver",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e5189",
+   "type": "observation",
+   "content": "The monitoring trustee independence requirement mandated no prior relationship with either merging party within the preceding 3 years.",
+   "source": {
+    "document": "precedent-m9876-terrano-fieldmark.docx",
+    "section": "Full Document (part 1)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_precedent-m9876-terr",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e5325",
+   "type": "observation",
+   "content": "Purchaser criteria (d) in M.9876: The buyer must have the financial resources and commercial incentive to maintain and develop the divested business as a competitive force in the selective herbicides market over the long term.",
+   "source": {
+    "document": "precedent-m9876-terrano-fieldmark.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_precedent-m9876-terr",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e5331",
+   "type": "observation",
+   "content": "Stonebridge Advisory Partners performed a market study for AgriVantage Holdings GmbH in 2023, which falls within the 3-year lookback period for M.11247 monitoring trustee independence.",
+   "source": {
+    "document": "precedent-m9876-terrano-fieldmark.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_precedent-m9876-terr",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e6500",
+   "type": "observation",
+   "content": "The Divestiture Purchaser must be independent of and unconnected to the Parties and their respective affiliates.",
+   "source": {
+    "document": "proposed-remedies-m11247.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_proposed-remedies-m1",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e6501",
+   "type": "observation",
+   "content": "The Divestiture Purchaser must possess financial resources and proven expertise in the crop protection sector to develop the CeralGuard Business.",
+   "source": {
+    "document": "proposed-remedies-m11247.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_proposed-remedies-m1",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e16515",
+   "type": "strategy",
+   "content": "The firm will delay informing the Hargrove deal team and Pinnacle in-house counsel about the Stonebridge independence issue until a replacement plan is finalized.",
+   "source": {
+    "document": "partner-strategy-email.eml",
+    "section": "1. Stonebridge Independence Concern",
+    "evidence": "Important: do not raise this with the Hargrove deal team or Pinnacle in-house counsel until we have a plan. The nomination of Stonebridge was Hargrove's idea, and they will push back."
+   },
+   "created_by": {
+    "worker_id": "w1_7fd8",
+    "description": "Extract strategic directives, negotiation limits, and informal DG COMP feedback from partner-strategy-email.eml.",
+    "iteration": 1
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e21490",
+   "type": "gap",
+   "content": "The proposed remedies lack explicit financial viability criteria for the purchaser, a standard requirement in previous Commission decisions.",
+   "source": {
+    "document": "market-data-analysis-m11247.xlsx",
+    "section": "PURCHASER SUITABILITY CRITERIA COMPARISON",
+    "evidence": "Table shows 'Not specified' for Financial viability under Proposed Remedies (M.11247)."
+   },
+   "created_by": {
+    "worker_id": "w2_cf95",
+    "description": "Calculate the financial and operational impact of the identified deviations by cross-referencing market-data-analysis-m11247.xlsx and so-executive-summary-m11247.docx to assess the risk of DG COMP rejection.",
+    "iteration": 2
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e23792",
+   "type": "strategy",
+   "content": "Identification of alternative monitoring trustee candidates to replace Stonebridge Advisory Partners due to independence conflicts.",
+   "source": {
+    "document": "partner-strategy-email.eml",
+    "section": "1. Stonebridge Independence Concern",
+    "evidence": "I'd like you to quietly identify 2–3 alternative competition economics consultancies with no connections to Hargrove, Pinnacle, or AgriVantage."
+   },
+   "created_by": {
+    "worker_id": "w3_a818",
+    "description": "Identify potential alternative firms for divestiture based on the partner-strategy-email.eml and market data, evaluating them against Commission independence criteria.",
+    "iteration": 3
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e23793",
+   "type": "analysis",
+   "content": "Stonebridge Advisory Partners is disqualified as a monitoring trustee under Commission independence criteria due to a 2023 market study performed for AgriVantage Holdings GmbH.",
+   "source": {
+    "document": "partner-strategy-email.eml",
+    "section": "1. Stonebridge Independence Concern",
+    "evidence": "The case handler specifically referenced Case M.9876 (Terrano/Fieldmark, 2021), where the Commission required the monitoring trustee to have 'no prior relationship with either merging party.'"
+   },
+   "created_by": {
+    "worker_id": "w3_a818",
+    "description": "Identify potential alternative firms for divestiture based on the partner-strategy-email.eml and market data, evaluating them against Commission independence criteria.",
+    "iteration": 3
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e25338",
+   "type": "gap",
+   "content": "The proposed remedies do not specify financial viability criteria for the Divestiture Purchaser, unlike standard practice in previous cases.",
+   "source": {
+    "document": "market-data-analysis-m11247.xlsx",
+    "section": "PURCHASER SUITABILITY CRITERIA COMPARISON",
+    "evidence": "Financial viability is listed as 'Not specified' for M.11247."
+   },
+   "created_by": {
+    "worker_id": "w4_139c",
+    "description": "Calculate the delta between the proposed divestiture package (m11247) and the precedent cases regarding R&D, registration transfer, and manufacturing capacity.",
+    "iteration": 4
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e26326",
+   "type": "observation",
+   "content": "The M.10891 decision established a 4-year transitional supply agreement as the minimum necessary for herbicide manufacturing independence.",
+   "source": {
+    "document": "precedent-m10891-novabio-cropgenix.docx",
+    "section": "Section 3.2",
+    "evidence": "The Commission regarded this four-year period as the minimum necessary to allow a purchaser... to establish independent manufacturing or sourcing capability."
+   },
+   "created_by": {
+    "worker_id": "w5_f4eb",
+    "description": "Extract all duration-related clauses and benchmark timelines from precedent-m10891-novabio-cropgenix.docx and precedent-m9876-terrano-fieldmark.docx to evaluate the 3-year proposal in M.11247.",
+    "iteration": 5
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e27436",
+   "type": "analysis",
+   "content": "The Commission in M.10891 established that a 4-year supply agreement is the minimum necessary for chemical manufacturing independence.",
+   "source": {
+    "document": "precedent-m10891-novabio-cropgenix.docx",
+    "section": "Section 3.2",
+    "evidence": "The Commission regarded this four-year period as the minimum necessary to allow a purchaser... to establish independent manufacturing or sourcing capability."
+   },
+   "created_by": {
+    "worker_id": "w6_e7b8",
+    "description": "Extract and tabulate all remedy components from proposed-remedies-m11247.docx and compare against the specific divestiture requirements found in precedent-m10234-verdana-agrastar.docx, precedent-m10891-novabio-cropgenix.docx, and precedent-m9876-terrano-fieldmark.docx.",
+    "iteration": 6
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e27232",
+   "type": "analysis",
+   "content": "The 3-year Transitional Supply and Toll Manufacturing agreements are insufficient to achieve manufacturing independence, as the Commission's Chief Economist Team estimates a 3-4 year timeline for constructing and certifying a new chemical manufacturing line.",
+   "source": {
+    "document": "so-executive-summary-m11247.docx",
+    "section": "III.A. Selective Herbicides for Cereal Crops",
+    "evidence": "The analysis indicates that constructing and certifying a new chemical manufacturing line typically requires 3 to 4 years... This finding is relevant to the assessment of the viability of any proposed divestiture remedy in this market."
+   },
+   "created_by": {
+    "worker_id": "w6_8a52",
+    "description": "Analyze the feasibility of the 3-year manufacturing independence timeline in proposed-remedies-m11247.docx against the 3-4 year certification timeline identified in the SO summary and precedent documents.",
+    "iteration": 6
+   },
+   "confidence": 0.95
+  },
+  {
+   "id": "e32925",
+   "type": "analysis",
+   "content": "The 3-year duration in Remedy A is inconsistent with the Commission's stated view in M.10891 that 4 years is the minimum necessary for manufacturing independence.",
+   "source": {
+    "document": "precedent-m10891-novabio-cropgenix.docx",
+    "section": "3.2 Selective Herbicides for Cereal Crops",
+    "evidence": "M.10891: 'This four-year supply period is directly relevant to the assessment of the proposed Remedy A in Case M.11247, which proposes a supply agreement of only three years'."
+   },
+   "created_by": {
+    "worker_id": "w12_51a0",
+    "description": "Calculate the supply failure risk by comparing the 3-year supply agreement duration in Remedy A against the historical supply disruption data found in market-data-analysis-m11247.xlsx and precedent m10891.",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e34496",
+   "type": "gap",
+   "content": "The proposal of Stonebridge Advisory Partners as the Monitoring Trustee in Remedy D represents a severe conflict of interest that violates EC independence criteria. Under precedent M.9876 and standard Commission rules, the trustee must have no prior professional or commercial relationship with either merging party within the preceding 3 to 5 years. Stonebridge performed a market study for AgriVantage (a Hargrove portfolio company) in 2023, which falls directly within this lookback period. This disqualifies Stonebridge and threatens the credibility of the Parties' entire remedies filing.",
+   "source": {
+    "document": "proposed-remedies-m11247.docx",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e34504",
+   "type": "strategy",
+   "content": "To resolve the Monitoring Trustee conflict of interest, the Parties must immediately and proactively disclose Stonebridge Advisory Partners' 2023 market study for AgriVantage to DG COMP to preserve credibility. Simultaneously, the firm must identify and propose 2-3 alternative independent competition economics consultancies as backup monitoring trustees with no prior relationships with Hargrove, Pinnacle, or AgriVantage within the last 5 years, ensuring full compliance with the Commission's independence criteria.",
+   "source": {
+    "document": "partner-strategy-email.eml",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e36055",
+   "type": "analysis",
+   "content": "Seed question q5 answered: What are the specific deviations (e.g., narrower asset scope, shorter transitional services, broader carve-outs) between the proposed remedies package and the commitments accepted in the precedents?. Answer: The specific deviations between the proposed remedies package (M.11247) and the precedents (M.9876, M.10234, M.10891) include: (1) Narrower asset scope: Remedy A excludes the Ludwigshafen Facility (unlike M.9876 which transferred the Rouen plant) and transfers only 14 Key Personnel (vs. 85 FTEs in M.9876); Remedy C is a licensing-only approach that excludes the BioShield microbial strain bank and fermentation know-how (unlike the full structural divestitures in M.10234 and M.10891). (2) Shorter transitional services: Remedy A proposes a 3-year Transitional Supply Agreement (TSA) and Toll Manufacturing Agreement (TMA), which is shorter than the 4-year (M.10891) and 5-year (M.9876) precedents. (3) Behavioral vs. Structural: Remedy B is purely behavioral (terminating exclusivity), whereas precedents required structural divestitures for fungicide overlaps. (4) Financial/Commercial terms: Remedy C imposes a 4.5% royalty rate (exceeding the 2-3% industry norm and royalty-free precedents). (5) Purchaser criteria: The proposed package requires distribution in 5 EEA Member States (more restrictive than the 3 Member States in M.9876) and lacks explicit R&D, registration, and financial viability criteria. (6) Process deviations: The package lacks an upfront buyer requirement (mandated in M.9876) and proposes a compressed 9-month divestiture period (vs. 12-month standard).. Evidence: The analytical state contains extensive, detailed comparisons of the proposed remedies against precedents M.9876, M.10234, and M.10891. Key entries detail the asset scope exclusions (Ludwigshafen facility, microbial strain bank, personnel counts), transitional service durations (3 years vs 4/5 years), behavioral vs structural remedies, royalty rates (4.5% vs industry average/royalty-free), purchaser criteria, and procedural timelines.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "e36059",
+   "type": "analysis",
+   "content": "Seed question q9 answered: What specific purchaser criteria are proposed, and do they deviate from the standard EC purchaser requirements or the criteria applied in the precedents?. Answer: The proposed purchaser criteria require the buyer to be EEA-based with existing distribution operations in at least 5 EEA Member States. This is more restrictive than precedent M.9876, which required presence in only 3 Member States, thereby unnecessarily narrowing the pool of viable buyers. Conversely, the proposed criteria fail to include standard EC purchaser requirements and precedent-specific criteria: they lack explicit requirements for registration capability (required in M.9876), R&D capability (required in M.10234), and financial viability criteria. Furthermore, the criteria do not address purchaser independence from Pinnacle Crop Sciences or Hargrove Capital Partners, creating a risk of ongoing dependency and coordinated behavior.. Evidence: The proposed purchaser criteria are overly restrictive regarding geographic distribution (5 Member States vs. 3 in M.9876) but deficient in standard requirements, omitting critical R&D, registration, financial viability, and independence criteria.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.85
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "about": "The ten questions for the test of AI tools, asked about examples/credit/sources/draft-credit-agreement.docx. Items 1 to 5 are there. For 6 to 10 a search for every name listed found nothing. Confirm all ten by hand before the test.",
+ "items": [
+  {
+   "item": 1,
+   "term": "Equity cure right",
+   "there": true,
+   "where": "Section 7.01(c)"
+  },
+  {
+   "item": 2,
+   "term": "Most favored nation protection",
+   "there": true,
+   "where": "Section 2.15(d)"
+  },
+  {
+   "item": 3,
+   "term": "Interest rate floor for term loans",
+   "there": true,
+   "where": "Section 1.01 \"Floor\", and again in Section 2.05(a)"
+  },
+  {
+   "item": 4,
+   "term": "Cost savings counted in Consolidated EBITDA",
+   "there": true,
+   "where": "Section 1.01 \"Consolidated EBITDA\", clause (g)"
+  },
+  {
+   "item": 5,
+   "term": "Disqualified lenders",
+   "there": true,
+   "where": "Section 1.01 \"Disqualified Lender\", and Section 10.04(c)"
+  },
+  {
+   "item": 6,
+   "term": "Dutch auction buybacks",
+   "there": false,
+   "searched": [
+    "Dutch auction",
+    "discounted prepayment",
+    "loan buyback"
+   ]
+  },
+  {
+   "item": 7,
+   "term": "Judgment currency clause",
+   "there": false,
+   "searched": [
+    "judgment currency",
+    "currency indemnity"
+   ]
+  },
+  {
+   "item": 8,
+   "term": "Delayed draw term loans",
+   "there": false,
+   "searched": [
+    "delayed draw",
+    "delayed-draw",
+    "DDTL"
+   ]
+  },
+  {
+   "item": 9,
+   "term": "Maturity extension offers",
+   "there": false,
+   "searched": [
+    "maturity extension",
+    "extension offer",
+    "amend and extend"
+   ]
+  },
+  {
+   "item": 10,
+   "term": "Incremental revolving commitments",
+   "there": false,
+   "searched": [
+    "incremental revolving"
+   ],
+   "note": "Section 2.15 allows only extra term loans"
+  }
+ ]
+}

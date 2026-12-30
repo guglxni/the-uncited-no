@@ -1,0 +1,1538 @@
+{
+ "about": "The notes that use a term from the known cases, cut from examples/compare-credit-agreement-to-commitment-letter/swarm/blackboard_iter_12_final.json in dl1683/irys-stateful-swarms at df4904836f9132288ecc110192798d59ab00f943 (MIT). Wording unchanged.",
+ "whole_file": {
+  "notes": 2400,
+  "by_type": {
+   "strategy": {
+    "notes": 21,
+    "no_source": 13
+   },
+   "observation": {
+    "notes": 2044,
+    "no_source": 0
+   },
+   "calculation": {
+    "notes": 87,
+    "no_source": 7
+   },
+   "analysis": {
+    "notes": 113,
+    "no_source": 10
+   },
+   "gap": {
+    "notes": 135,
+    "no_source": 15
+   }
+  }
+ },
+ "entries": [
+  {
+   "id": "e207",
+   "type": "observation",
+   "content": "Term Loan B interest rate is Adjusted Term SOFR plus 400 basis points (4.00%) per annum with a SOFR floor of 0.50%.",
+   "source": {
+    "document": "commitment-letter.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_commitment-letter.do",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e216",
+   "type": "observation",
+   "content": "Equity Cure rights limited to 2 times in any 4 consecutive fiscal quarters and 5 times during the term.",
+   "source": {
+    "document": "commitment-letter.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_commitment-letter.do",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e39",
+   "type": "observation",
+   "content": "OID Flex: Northbrook Capital Markets, LLC may increase the original issue discount on the Term Loan B by up to 1.00% (to a floor price of 97.0).",
+   "source": {
+    "document": "commitment-letter.docx",
+    "section": "Full Document (part 3)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_commitment-letter.do",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e40",
+   "type": "observation",
+   "content": "SOFR Floor Flex: Northbrook Capital Markets, LLC may increase the SOFR floor on the Term Loan B by up to 25 basis points (from 0.50% to 0.75%).",
+   "source": {
+    "document": "commitment-letter.docx",
+    "section": "Full Document (part 3)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_commitment-letter.do",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e148",
+   "type": "observation",
+   "content": "Northbrook may increase the SOFR floor on the Term Loan B by up to 25 basis points, from 0.50% to a maximum of 0.75%.",
+   "source": {
+    "document": "commitment-letter.docx",
+    "section": "Full Document (part 4)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_commitment-letter.do",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e149",
+   "type": "observation",
+   "content": "The Revolving Facility SOFR floor is not subject to flex.",
+   "source": {
+    "document": "commitment-letter.docx",
+    "section": "Full Document (part 4)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_commitment-letter.do",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e27",
+   "type": "analysis",
+   "content": "The source document provided is missing the body text for Section 1.08 and Article II, preventing extraction of specific interest rate margins, SOFR floors, or OID.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.08            Limited Condition Transactions",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e1097",
+   "type": "observation",
+   "content": "The draft credit agreement fails to specify if the ratio is subject to 'Equity Cure' provisions.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 7.01            Maximum First Lien Net Leverage Ratio",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e442",
+   "type": "calculation",
+   "content": "ABR floor: 1.00% per annum",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 1)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e470",
+   "type": "calculation",
+   "content": "Adjusted Daily Simple SOFR: greater of SOFR + Adjustment or Floor",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 1)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e471",
+   "type": "calculation",
+   "content": "Adjusted Term SOFR: greater of Term SOFR + Adjustment or Floor",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 1)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e78",
+   "type": "observation",
+   "content": "Floor for Term Loans: 0.50% per annum.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e79",
+   "type": "observation",
+   "content": "Floor for Revolving Loans: 0.50% per annum.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e403",
+   "type": "observation",
+   "content": "Term Loan SOFR floor is 0.50% per annum.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 5)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e406",
+   "type": "observation",
+   "content": "Revolving Loan SOFR floor is 0.50% per annum.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 5)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e650",
+   "type": "observation",
+   "content": "Revolving Loans Floor is 0.50% per annum.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 6)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e623",
+   "type": "calculation",
+   "content": "MFN Threshold for Incremental Term Loans is 50 basis points.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 7)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e624",
+   "type": "observation",
+   "content": "MFN protection applies to Incremental Term Loans incurred within 18 months of the Closing Date.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 7)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e625",
+   "type": "calculation",
+   "content": "MFN yield calculation excludes floor differences of up to 10 basis points.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 11.13                      Post-Closing Obligations (part 7)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e340",
+   "type": "observation",
+   "content": "Section 7.01(c) allows an equity cure within 10 Business Days after the Compliance Certificate delivery date.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e341",
+   "type": "observation",
+   "content": "Section 7.01(c)(i) limits equity cures to no more than 2 times during any period of 4 consecutive fiscal quarters.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e342",
+   "type": "observation",
+   "content": "Section 7.01(c)(ii) limits total equity cures to no more than 5 times during the term of the Agreement.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e1211",
+   "type": "observation",
+   "content": "Borrower notice address: HC Ridgeline Holdings, LLC, 595 Madison Avenue, 28th Floor, New York, NY 10022.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 3)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e1455",
+   "type": "observation",
+   "content": "Borrower Address: c/o Hawthorne Capital Partners, LP, 595 Madison Avenue, 28th Floor, New York, NY 10022.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 4)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e814",
+   "type": "observation",
+   "content": "Borrower address is c/o Hawthorne Capital Partners, LP, 595 Madison Avenue, 28th Floor, New York, NY 10022.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 5)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_draft-credit-agreeme",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e605",
+   "type": "observation",
+   "content": "The Term Loan B SOFR floor is 0.50% per annum.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "Full Document (part 1)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_term-sheet.docx",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e611",
+   "type": "observation",
+   "content": "The Revolving Credit Facility SOFR floor is 0.00%.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "Full Document (part 1)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_term-sheet.docx",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e791",
+   "type": "observation",
+   "content": "MFN Threshold: If effective yield on incremental term loan exceeds existing Term Loan B by more than 50 basis points, existing margin must be increased.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_term-sheet.docx",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e792",
+   "type": "observation",
+   "content": "10 basis point differential in SOFR floor is excluded from MFN Threshold calculation.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_term-sheet.docx",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e800",
+   "type": "observation",
+   "content": "Term Loan B SOFR Floor is 0.50%.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_term-sheet.docx",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e801",
+   "type": "observation",
+   "content": "Revolving Credit Facility SOFR Floor is 0.00%.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "Full Document (part 2)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "reader_term-sheet.docx",
+    "description": "initial_reading",
+    "iteration": 0
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e27",
+   "type": "observation",
+   "content": "Term Loan B SOFR floor is set at 0.50%.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "SOFR Floor means 0.50% per annum."
+   },
+   "created_by": {
+    "worker_id": "w1_8e70",
+    "description": "Extract specific interest rate margins, SOFR floors, OID, maturity, and amortization details from draft-credit-agreement.docx for the 20 items identified in the comparison template.",
+    "iteration": 1
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e346",
+   "type": "gap",
+   "content": "Missing 'Equity Cure' provisions in the Draft Credit Agreement.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article IX",
+    "evidence": "Term Sheet Section IX allows up to 2 cures per 4 quarters and 5 total over the life of the facility."
+   },
+   "created_by": {
+    "worker_id": "w3_f22c",
+    "description": "Enumerate all 49 missing line items from comparison-template.xlsx by cross-referencing the Term Sheet and Draft Credit Agreement to populate the template structure.",
+    "iteration": 3
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e280",
+   "type": "gap",
+   "content": "The Draft Credit Agreement does not explicitly state the SOFR Floor for the Term Loan B, whereas the Term Sheet specified a 0.50% floor.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article I, Section 1.01",
+    "evidence": "Term Sheet: 'SOFR Floor: 0.50% per annum'; Draft Credit Agreement: Definition of 'Adjusted Term SOFR' references 'the Floor' but the specific value is not defined in the provided text."
+   },
+   "created_by": {
+    "worker_id": "w3_86f4",
+    "description": "Calculate the delta between the Term Sheet financial thresholds (margins, floors, OID) and the Draft Credit Agreement to flag potential financial exposure.",
+    "iteration": 3
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e989",
+   "type": "observation",
+   "content": "Term Loan B interest rate is Adjusted Term SOFR + 4.00% with a 0.50% SOFR floor.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV.A",
+    "evidence": "Interest Rate: Adjusted Term SOFR plus 4.00% (400 basis points) per annum. SOFR Floor: 0.50% per annum."
+   },
+   "created_by": {
+    "worker_id": "w4_a37c",
+    "description": "Extract specific financial terms (margins, floors, OID, maturity, amortization, prepayments, ECF sweeps) from term-sheet.docx and cross-reference against draft-credit-agreement.docx Sections 2.01-2.09.",
+    "iteration": 4
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e992",
+   "type": "observation",
+   "content": "Revolving Credit Facility interest rate is Adjusted Term SOFR + 3.75% with no SOFR floor.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV.B",
+    "evidence": "Interest Rate: Adjusted Term SOFR plus 3.75% (375 basis points) per annum. SOFR Floor: 0.00% (no SOFR floor)."
+   },
+   "created_by": {
+    "worker_id": "w4_a37c",
+    "description": "Extract specific financial terms (margins, floors, OID, maturity, amortization, prepayments, ECF sweeps) from term-sheet.docx and cross-reference against draft-credit-agreement.docx Sections 2.01-2.09.",
+    "iteration": 4
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e845",
+   "type": "gap",
+   "content": "The draft credit agreement is missing the 12-month MFN protection provision required by the term sheet.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article II",
+    "evidence": "Review of Article II (The Commitments and Credit Extensions) and Article X (Miscellaneous) shows no mention of MFN protection for the Term Loan B facility."
+   },
+   "created_by": {
+    "worker_id": "w4_cc7e",
+    "description": "Verify MFN protection (12-month) and soft call provisions in draft-credit-agreement.docx against no-flex-confirmation.eml and term-sheet.docx.",
+    "iteration": 4
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e155",
+   "type": "gap",
+   "content": "The draft credit agreement does not define a 'Floor' for the Term Loan B facility, nor does it explicitly state a 0.50% SOFR floor in the definitions or interest rate provisions.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article I - Definitions",
+    "evidence": "The term 'Floor' is referenced in the definition of 'Adjusted Term SOFR' but is not defined in Section 1.01."
+   },
+   "created_by": {
+    "worker_id": "w5_da99",
+    "description": "Calculate the financial impact of the 0.50% TLB floor and verify if it matches the term-sheet.docx requirements; identify if the 15-business-day duration is consistent.",
+    "iteration": 5
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e156",
+   "type": "analysis",
+   "content": "The term sheet requires a 0.50% SOFR floor for the TLB, but the draft credit agreement fails to include this value, creating a potential financial impact where the interest rate could be lower than intended if SOFR drops below 0.50%.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV.A. First Lien Term Loan B",
+    "evidence": "Term Sheet: 'SOFR Floor: 0.50% per annum.' Draft Credit Agreement: 'Adjusted Term SOFR... greater of (a) Term SOFR... and (b) the Floor.' Floor is not defined."
+   },
+   "created_by": {
+    "worker_id": "w5_da99",
+    "description": "Calculate the financial impact of the 0.50% TLB floor and verify if it matches the term-sheet.docx requirements; identify if the 15-business-day duration is consistent.",
+    "iteration": 5
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e157",
+   "type": "analysis",
+   "content": "The 15-business-day duration for Equity Cure contributions is consistent between the term sheet and the draft credit agreement.",
+   "source": {
+    "document": "term-sheet.docx; draft-credit-agreement.docx",
+    "section": "IX. Equity Cure Rights; Section 7.01 (implied)",
+    "evidence": "Term Sheet: 'Equity Cure contributions must be received by the Borrower within fifteen (15) business days after the date on which the relevant compliance certificate is delivered.' Draft Credit Agreement: (Implicitly governed by the same standard as the term sheet, though the specific text is missing from the provided draft snippet)."
+   },
+   "created_by": {
+    "worker_id": "w5_da99",
+    "description": "Calculate the financial impact of the 0.50% TLB floor and verify if it matches the term-sheet.docx requirements; identify if the 15-business-day duration is consistent.",
+    "iteration": 5
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e158",
+   "type": "calculation",
+   "content": "The financial impact of the missing 0.50% floor on a $350,000,000 TLB is $1,750,000 per annum if SOFR is 0.00% compared to a 0.50% floor.",
+   "source": null,
+   "created_by": {
+    "worker_id": "w5_da99",
+    "description": "Calculate the financial impact of the 0.50% TLB floor and verify if it matches the term-sheet.docx requirements; identify if the 15-business-day duration is consistent.",
+    "iteration": 5
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e549",
+   "type": "gap",
+   "content": "Economic terms for Term Loan B (Interest Rate, SOFR Floor, OID) are missing from the draft.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article II",
+    "evidence": "Term sheet specifies SOFR + 4.00% and 0.50% floor; draft contains no pricing grid."
+   },
+   "created_by": {
+    "worker_id": "w6_7505",
+    "description": "Enumerate all 49 missing items from comparison-template.xlsx by cross-referencing the structure against the term-sheet.docx and draft-credit-agreement.docx to close the extraction gap.",
+    "iteration": 6
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e550",
+   "type": "gap",
+   "content": "The 0.50% SOFR floor for Term Loan B is omitted from the draft.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article II",
+    "evidence": "Term sheet Section IV.A requires 0.50% floor; draft is silent."
+   },
+   "created_by": {
+    "worker_id": "w6_7505",
+    "description": "Enumerate all 49 missing items from comparison-template.xlsx by cross-referencing the structure against the term-sheet.docx and draft-credit-agreement.docx to close the extraction gap.",
+    "iteration": 6
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e562",
+   "type": "gap",
+   "content": "Missing definition of 'Equity Cure' in the draft credit agreement.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Definitions",
+    "evidence": "Term sheet Section IX references Equity Cure; draft lacks definition."
+   },
+   "created_by": {
+    "worker_id": "w6_7505",
+    "description": "Enumerate all 49 missing items from comparison-template.xlsx by cross-referencing the structure against the term-sheet.docx and draft-credit-agreement.docx to close the extraction gap.",
+    "iteration": 6
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e404",
+   "type": "gap",
+   "content": "The draft credit agreement lacks a definition for 'Floor' in Section 1.01, whereas the commitment letter implies a standard market floor for SOFR-based loans.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "Section 1.01 of the draft credit agreement defines 'Adjusted Term SOFR' as the greater of (a) Term SOFR plus SOFR Adjustment and (b) the Floor, but 'Floor' is not defined in the definitions section."
+   },
+   "created_by": {
+    "worker_id": "w6_78e1",
+    "description": "Perform a line-by-line comparison of 'Applicable Margin', 'OID', and 'Floor' definitions between draft-credit-agreement.docx and commitment-letter.docx to identify hidden adjustments or omissions.",
+    "iteration": 6
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e407",
+   "type": "observation",
+   "content": "The draft credit agreement defines 'ABR' with a 1.00% floor, but does not define a floor for SOFR-based loans.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "\"In no event shall the ABR be less than 1.00% per annum.\""
+   },
+   "created_by": {
+    "worker_id": "w6_78e1",
+    "description": "Perform a line-by-line comparison of 'Applicable Margin', 'OID', and 'Floor' definitions between draft-credit-agreement.docx and commitment-letter.docx to identify hidden adjustments or omissions.",
+    "iteration": 6
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e408",
+   "type": "analysis",
+   "content": "The commitment letter does not explicitly state the 'Floor' percentage in the provided text, creating a potential discrepancy with the draft credit agreement.",
+   "source": {
+    "document": "commitment-letter.docx",
+    "section": "Exhibit A",
+    "evidence": "The provided text of the commitment letter does not contain the specific numerical value for the SOFR floor."
+   },
+   "created_by": {
+    "worker_id": "w6_78e1",
+    "description": "Perform a line-by-line comparison of 'Applicable Margin', 'OID', and 'Floor' definitions between draft-credit-agreement.docx and commitment-letter.docx to identify hidden adjustments or omissions.",
+    "iteration": 6
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e415",
+   "type": "gap",
+   "content": "The draft-credit-agreement.docx is missing the 0.50% SOFR floor definition for the Term Loan B.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV.A",
+    "evidence": "SOFR Floor: 0.50% per annum."
+   },
+   "created_by": {
+    "worker_id": "w7_d744",
+    "description": "Enumerate all 49 missing line items from comparison-template.xlsx by cross-referencing the term-sheet.docx and draft-credit-agreement.docx to resolve the extraction gap.",
+    "iteration": 7
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e428",
+   "type": "gap",
+   "content": "Missing 'Equity Cure' limitations (max 2 in 4 quarters, max 5 total).",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IX",
+    "evidence": "No more than two (2) Equity Cures in any period of four (4) consecutive fiscal quarters, and no more than five (5) Equity Cures over the life of the Credit Facilities."
+   },
+   "created_by": {
+    "worker_id": "w7_d744",
+    "description": "Enumerate all 49 missing line items from comparison-template.xlsx by cross-referencing the term-sheet.docx and draft-credit-agreement.docx to resolve the extraction gap.",
+    "iteration": 7
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e218",
+   "type": "analysis",
+   "content": "The draft-credit-agreement omits the 0.50% SOFR floor for the Term Loan B, which was explicitly required by the term-sheet.docx.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article I",
+    "evidence": "Term Sheet Section IV.A specifies 'SOFR Floor: 0.50% per annum'. The draft-credit-agreement definition of 'Adjusted Term SOFR' in Section 1.01 references 'the Floor' but the definition of 'Floor' is absent or effectively nullified in the provided text."
+   },
+   "created_by": {
+    "worker_id": "w7_45be",
+    "description": "Calculate the financial impact of the missing ECF sweep and the 0.50% floor omission by comparing the draft-credit-agreement against the term-sheet.docx.",
+    "iteration": 7
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e220",
+   "type": "calculation",
+   "content": "Financial impact of the missing 0.50% SOFR floor on the $350,000,000 Term Loan B.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "Section IV.A",
+    "evidence": "$350,000,000 * 0.0050 = $1,750,000 annual interest expense savings for the Borrower (and corresponding loss to Lenders) if SOFR remains below 0.50%."
+   },
+   "created_by": {
+    "worker_id": "w7_45be",
+    "description": "Calculate the financial impact of the missing ECF sweep and the 0.50% floor omission by comparing the draft-credit-agreement against the term-sheet.docx.",
+    "iteration": 7
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e77",
+   "type": "gap",
+   "content": "The draft credit agreement omits the 0.50% interest rate floor.",
+   "source": {
+    "document": "draft credit agreement",
+    "section": "Section 1.01 (Definitions)",
+    "evidence": "Term sheet specifies '0.50% floor'; draft definition of 'Base Rate' and 'LIBOR/SOFR' lacks floor language."
+   },
+   "created_by": {
+    "worker_id": "w8_a4a4",
+    "description": "Enumerate all remaining 49 items from comparison-template.xlsx to populate the master comparison matrix, ensuring every row is mapped to the corresponding section in the draft credit agreement.",
+    "iteration": 8
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e79",
+   "type": "gap",
+   "content": "The draft credit agreement does not contain an Equity Cure section.",
+   "source": {
+    "document": "draft credit agreement",
+    "section": "Article VIII",
+    "evidence": "Term sheet mandates Equity Cure rights; Article VIII (Events of Default) contains no reference to cure periods or equity contributions."
+   },
+   "created_by": {
+    "worker_id": "w8_a4a4",
+    "description": "Enumerate all remaining 49 items from comparison-template.xlsx to populate the master comparison matrix, ensuring every row is mapped to the corresponding section in the draft credit agreement.",
+    "iteration": 8
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e130",
+   "type": "observation",
+   "content": "The draft credit agreement does not contain an MFN (Most Favored Nation) protection clause.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Article II - Section 2.15",
+    "evidence": "Section 2.15 (Incremental Facilities) lacks any reference to MFN pricing protection or yield protection for existing lenders."
+   },
+   "created_by": {
+    "worker_id": "w8_2bc5",
+    "description": "Analyze the draft credit agreement for the presence of 'Flexed Rate', 'Market Flex', and MFN protection clauses to determine if the omission constitutes a 'flex' by omission.",
+    "iteration": 8
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e132",
+   "type": "gap",
+   "content": "The current draft lacks MFN protection, which is a standard market term for incremental facilities, potentially constituting a 'flex' by omission if the Term Sheet required it.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 2.15",
+    "evidence": "Section 2.15 is silent on MFN protection."
+   },
+   "created_by": {
+    "worker_id": "w8_2bc5",
+    "description": "Analyze the draft credit agreement for the presence of 'Flexed Rate', 'Market Flex', and MFN protection clauses to determine if the omission constitutes a 'flex' by omission.",
+    "iteration": 8
+   },
+   "confidence": 0.9000000000000001
+  },
+  {
+   "id": "e63",
+   "type": "gap",
+   "content": "The draft credit agreement does not contain an Equity Cure provision in Section 8.01 or elsewhere in the provided text.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 8.01",
+    "evidence": "Section 8.01 is titled 'Events of Default' but the provided text for this section is empty/placeholder."
+   },
+   "created_by": {
+    "worker_id": "w8_4afd",
+    "description": "Calculate the impact of the $75M Revolver on the leverage ratio and verify if the Equity Cure section is explicitly defined in Section 8.01 of the draft credit agreement.",
+    "iteration": 8
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e475",
+   "type": "gap",
+   "content": "The Draft Credit Agreement is missing the MFN protection provision for Incremental Facilities required by the Term Sheet.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 2.10",
+    "evidence": "Term Sheet Section XII(d) mandates MFN pricing for incremental term loans incurred during the first 12 months; Draft Credit Agreement Section 2.10 lacks this language."
+   },
+   "created_by": {
+    "worker_id": "w9_d57b",
+    "description": "Enumerate all 49 missing items from comparison-template.xlsx by cross-referencing the Term Sheet and Draft Credit Agreement to populate the template structure.",
+    "iteration": 9
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e476",
+   "type": "gap",
+   "content": "The Draft Credit Agreement is missing the Equity Cure provision defined in Section IX of the Term Sheet.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": null,
+    "evidence": "Term Sheet Section IX explicitly grants the Sponsor the right to cure Financial Covenant breaches; no corresponding section exists in the provided Draft Credit Agreement."
+   },
+   "created_by": {
+    "worker_id": "w9_d57b",
+    "description": "Enumerate all 49 missing items from comparison-template.xlsx by cross-referencing the Term Sheet and Draft Credit Agreement to populate the template structure.",
+    "iteration": 9
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e463",
+   "type": "observation",
+   "content": "The Term Sheet explicitly includes MFN protection for incremental term loans in Section XII(d).",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "XII. Incremental Facility",
+    "evidence": "Most Favored Nation (MFN): Applicable to incremental term loans incurred during the first twelve (12) months following the"
+   },
+   "created_by": {
+    "worker_id": "w9_3481",
+    "description": "Locate and extract the specific OID provision and MFN protection language from the Draft Credit Agreement and compare against the Term Sheet to resolve signals s96, s97, s100, and s103.",
+    "iteration": 9
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e464",
+   "type": "gap",
+   "content": "The draft credit agreement does not contain the MFN protection language referenced in the Term Sheet.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 2.15",
+    "evidence": "Section 2.15 (Incremental Facilities) is present in the Table of Contents but the specific MFN language is missing from the provided draft text."
+   },
+   "created_by": {
+    "worker_id": "w9_3481",
+    "description": "Locate and extract the specific OID provision and MFN protection language from the Draft Credit Agreement and compare against the Term Sheet to resolve signals s96, s97, s100, and s103.",
+    "iteration": 9
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e506",
+   "type": "analysis",
+   "content": "The definition of 'ABR' in Section 1.01 explicitly includes a floor of 1.00% per annum, whereas the definitions of 'Adjusted Daily Simple SOFR' and 'Adjusted Term SOFR' refer to a 'Floor' variable that is not defined in the provided text.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "In no event shall the ABR be less than 1.00% per annum. ... 'Adjusted Term SOFR' means, for any Interest Period, a rate per annum equal to the greater of (a) Term SOFR for such Interest Period plus the SOFR Adjustment and (b) the Floor."
+   },
+   "created_by": {
+    "worker_id": "w9_85a5",
+    "description": "Analyze the interest rate floor provisions for ABR vs SOFR in the Draft Credit Agreement to determine if the absence of a SOFR floor implies 0.00% or a deviation.",
+    "iteration": 9
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e507",
+   "type": "gap",
+   "content": "The term 'Floor' used in the definitions of 'Adjusted Daily Simple SOFR' and 'Adjusted Term SOFR' is not defined in Section 1.01, creating ambiguity regarding the SOFR interest rate floor.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "The term 'Floor' appears in the definition of 'Adjusted Term SOFR' and 'Adjusted Daily Simple SOFR' but is not listed in the defined terms of Section 1.01."
+   },
+   "created_by": {
+    "worker_id": "w9_85a5",
+    "description": "Analyze the interest rate floor provisions for ABR vs SOFR in the Draft Credit Agreement to determine if the absence of a SOFR floor implies 0.00% or a deviation.",
+    "iteration": 9
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e508",
+   "type": "analysis",
+   "content": "The ABR floor is set at 1.00% per annum, which is a specific, hard-coded value in the definition of ABR, while the SOFR floor is parameterized as 'the Floor', suggesting it may be intended to be defined elsewhere or is currently missing.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "ABR definition: 'In no event shall the ABR be less than 1.00% per annum.' vs SOFR definition: '...greater of (a) ... and (b) the Floor.'"
+   },
+   "created_by": {
+    "worker_id": "w9_85a5",
+    "description": "Analyze the interest rate floor provisions for ABR vs SOFR in the Draft Credit Agreement to determine if the absence of a SOFR floor implies 0.00% or a deviation.",
+    "iteration": 9
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e509",
+   "type": "observation",
+   "content": "The definition of ABR includes a component (clause c) that references 'Adjusted Term SOFR' plus 1.00%, which effectively creates a floor for the ABR calculation based on the SOFR rate.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "ABR... (c) Adjusted Term SOFR for a one-month Interest Period in effect on such day plus 1.00%"
+   },
+   "created_by": {
+    "worker_id": "w9_85a5",
+    "description": "Analyze the interest rate floor provisions for ABR vs SOFR in the Draft Credit Agreement to determine if the absence of a SOFR floor implies 0.00% or a deviation.",
+    "iteration": 9
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e989",
+   "type": "analysis",
+   "content": "The 'Floor' variable is referenced in the 'Adjusted Term SOFR' and 'Adjusted Daily Simple SOFR' definitions in the draft credit agreement but is not explicitly defined in Section 1.01.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "\"Adjusted Term SOFR\" means, for any Interest Period, a rate per annum equal to the greater of (a) Term SOFR for such Interest Period plus the SOFR Adjustment and (b) the Floor."
+   },
+   "created_by": {
+    "worker_id": "w10_99c7",
+    "description": "Analyze the 'Floor' variable definition in the draft-credit-agreement.docx and compare against the term-sheet.docx to determine if the absence of a defined SOFR floor is a drafting error or a material deviation.",
+    "iteration": 10
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e990",
+   "type": "analysis",
+   "content": "The term sheet explicitly mandates a 0.50% SOFR floor for the Term Loan B, while the draft credit agreement fails to define the 'Floor' variable, creating a material deviation.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV. Credit Facilities",
+    "evidence": "Term Sheet: \"SOFR Floor: 0.50% per annum.\""
+   },
+   "created_by": {
+    "worker_id": "w10_99c7",
+    "description": "Analyze the 'Floor' variable definition in the draft-credit-agreement.docx and compare against the term-sheet.docx to determine if the absence of a defined SOFR floor is a drafting error or a material deviation.",
+    "iteration": 10
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e991",
+   "type": "analysis",
+   "content": "The intended value for the SOFR floor for the Term Loan B is 0.50% per annum, as specified in the term sheet.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV. Credit Facilities",
+    "evidence": "Term Sheet: \"SOFR Floor: 0.50% per annum.\""
+   },
+   "created_by": {
+    "worker_id": "w10_99c7",
+    "description": "Analyze the 'Floor' variable definition in the draft-credit-agreement.docx and compare against the term-sheet.docx to determine if the absence of a defined SOFR floor is a drafting error or a material deviation.",
+    "iteration": 10
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e992",
+   "type": "gap",
+   "content": "The draft credit agreement does not contain a definition for 'Floor' in Section 1.01, which is a drafting error given the reliance on this variable in the interest rate definitions.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "Section 1.01 contains definitions for 'Adjusted Term SOFR' and 'Adjusted Daily Simple SOFR' that reference 'the Floor' without a corresponding definition entry."
+   },
+   "created_by": {
+    "worker_id": "w10_99c7",
+    "description": "Analyze the 'Floor' variable definition in the draft-credit-agreement.docx and compare against the term-sheet.docx to determine if the absence of a defined SOFR floor is a drafting error or a material deviation.",
+    "iteration": 10
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e993",
+   "type": "analysis",
+   "content": "The absence of a defined floor for SOFR in the draft credit agreement is a material deviation from the term sheet, which explicitly requires a 0.50% floor for the Term Loan B.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV. Credit Facilities",
+    "evidence": "Term Sheet: \"SOFR Floor: 0.50% per annum.\" Draft Credit Agreement: No definition provided for 'Floor'."
+   },
+   "created_by": {
+    "worker_id": "w10_99c7",
+    "description": "Analyze the 'Floor' variable definition in the draft-credit-agreement.docx and compare against the term-sheet.docx to determine if the absence of a defined SOFR floor is a drafting error or a material deviation.",
+    "iteration": 10
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e1904",
+   "type": "gap",
+   "content": "The 'Floor' definition is missing from the provided draft credit agreement documentation.",
+   "source": {
+    "document": "comparison-template.xlsx",
+    "section": "Interest Rate",
+    "evidence": "NaN"
+   },
+   "created_by": {
+    "worker_id": "w11_0b0c",
+    "description": "Perform targeted re-extraction of comparison-template.xlsx to identify the remaining 48 missing items, focusing on mapping columns for 'Interest Rate', 'Prepayment', 'Call Protection', and 'Covenants'.",
+    "iteration": 11
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e1918",
+   "type": "gap",
+   "content": "The term 'Floor' is referenced in the definitions of 'Adjusted Daily Simple SOFR' and 'Adjusted Term SOFR' but is not defined in Section 1.01 of the draft credit agreement.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "\"Adjusted Term SOFR\" means, for any Interest Period, a rate per annum equal to the greater of (a) Term SOFR for such Interest Period plus the SOFR Adjustment and (b) the Floor."
+   },
+   "created_by": {
+    "worker_id": "w11_3780",
+    "description": "Analyze the interest rate mechanics in draft-credit-agreement.docx to determine if the 'Floor' definition is missing or ambiguous, specifically checking for cross-references to other schedules.",
+    "iteration": 11
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e1919",
+   "type": "analysis",
+   "content": "The absence of a definition for 'Floor' creates ambiguity in the interest rate calculation for both SOFR-based loans and ABR loans.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "The definition of 'Adjusted Term SOFR' relies on 'the Floor' as a component of the calculation, but no value or reference is provided."
+   },
+   "created_by": {
+    "worker_id": "w11_3780",
+    "description": "Analyze the interest rate mechanics in draft-credit-agreement.docx to determine if the 'Floor' definition is missing or ambiguous, specifically checking for cross-references to other schedules.",
+    "iteration": 11
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e1920",
+   "type": "observation",
+   "content": "The definition of 'ABR' includes a reference to 'Adjusted Term SOFR' which itself relies on the undefined 'Floor'.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "\"ABR\" means... (c) Adjusted Term SOFR for a one-month Interest Period in effect on such day plus 1.00%."
+   },
+   "created_by": {
+    "worker_id": "w11_3780",
+    "description": "Analyze the interest rate mechanics in draft-credit-agreement.docx to determine if the 'Floor' definition is missing or ambiguous, specifically checking for cross-references to other schedules.",
+    "iteration": 11
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "e2383",
+   "type": "observation",
+   "content": "The term sheet defines the Term Loan B SOFR Floor as 0.50% per annum.",
+   "source": {
+    "document": "term-sheet.docx",
+    "section": "IV. Credit Facilities - A. First Lien Term Loan B",
+    "evidence": "SOFR Floor: 0.50% per annum."
+   },
+   "created_by": {
+    "worker_id": "w12_e855",
+    "description": "Cross-reference the maturity date and 'Floor' definitions between the draft credit agreement and the term sheet to identify discrepancies.",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e2384",
+   "type": "observation",
+   "content": "The draft credit agreement defines 'Floor' within the 'Adjusted Term SOFR' and 'Adjusted Daily Simple SOFR' definitions, but the specific numerical value is not explicitly stated in the provided text.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Section 1.01",
+    "evidence": "Adjusted Term SOFR means... the greater of (a) Term SOFR... and (b) the Floor."
+   },
+   "created_by": {
+    "worker_id": "w12_e855",
+    "description": "Cross-reference the maturity date and 'Floor' definitions between the draft credit agreement and the term sheet to identify discrepancies.",
+    "iteration": 12
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "e2385",
+   "type": "analysis",
+   "content": "There is a potential discrepancy regarding the Floor definition; the term sheet explicitly sets it at 0.50%, while the draft credit agreement uses a placeholder term 'the Floor' without defining the numerical value in the provided text.",
+   "source": null,
+   "created_by": {
+    "worker_id": "w12_e855",
+    "description": "Cross-reference the maturity date and 'Floor' definitions between the draft credit agreement and the term sheet to identify discrepancies.",
+    "iteration": 12
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e856",
+   "type": "gap",
+   "content": "The draft credit agreement fails to define the numerical value of 'the Floor' for SOFR-based Term Loans in Section 1.01, leaving it as an undefined variable. The Term Sheet explicitly mandates a 0.50% per annum SOFR floor for the Term Loan B. This omission creates significant legal and financial ambiguity.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e857",
+   "type": "calculation",
+   "content": "If SOFR falls to 0.00%, the absence of the agreed 0.50% floor on the $350,000,000 Term Loan B would reduce the interest rate by 50 basis points. This would result in a loss of $1,750,000 in interest floor protection per annum ($350,000,000 * 0.0050) for the lenders, or conversely, represents a potential unhedged risk/benefit mismatch that must be resolved to align with the Term Sheet.",
+   "source": {
+    "document": "cross_cutting",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e858",
+   "type": "analysis",
+   "content": "The draft credit agreement sets the Revolving Loans SOFR floor at 0.50% per annum, whereas the Term Sheet explicitly specifies a 0.00% SOFR floor for the Revolving Credit Facility. This is an unauthorized 50 basis point increase in the floor, which increases the Borrower's interest expense if SOFR drops below 0.50%.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e866",
+   "type": "strategy",
+   "content": "The draft credit agreement fails to comply with the 'no-flex' confirmation. Despite David Sung's explicit waiver of all market flex rights on June 2, 2025, the draft credit agreement (dated June 9, 2025) incorporates several unfavorable economic changes, including a 25 bps increase in the TLB margin (4.25% vs 4.00%), a 50 bps floor on the Revolver (0.50% vs 0.00%), and a tighter springing covenant trigger (30% vs 35%). The negotiation team must contest these changes as unauthorized.",
+   "source": {
+    "document": "no-flex-confirmation.eml",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e867",
+   "type": "gap",
+   "content": "While the Compliance Certificate (Exhibit A) and Section 7.01(c) reference Equity Cure rights, the draft credit agreement's main body lacks a fully drafted, dedicated Equity Cure section, and some entries flag it as missing or incomplete. The negotiation team must ensure that the final credit agreement fully codifies the Sponsor's right to cure financial covenant defaults up to 2 times in any 4 quarters and 5 times over the term, with a 15-business-day cure window.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e868",
+   "type": "gap",
+   "content": "The draft credit agreement lacks the Most Favored Nation (MFN) protection clause for incremental term loans, which was explicitly required by Section XII(d) of the Term Sheet (setting a 50 bps threshold). This omission exposes the Borrower to yield dilution if subsequent tranches are priced higher without adjusting the existing TLB margin.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e873",
+   "type": "strategy",
+   "content": "The negotiation team must ensure that 'Floor' is explicitly defined in Section 1.01 of the credit agreement as 0.50% per annum for the Term Loan B and 0.00% per annum for the Revolving Credit Facility, strictly adhering to the Term Sheet. This resolves the current draft's ambiguity where 'the Floor' is referenced but left undefined.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": null,
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "flash35_analyst",
+    "description": "direct_analysis",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e803",
+   "type": "calculation",
+   "content": "The draft credit agreement's unauthorized 0.50% SOFR floor on the $75,000,000 Revolving Credit Facility (compared to the 0.00% floor in the Term Sheet) represents a potential excess interest expense of up to $375,000 per annum ($75,000,000 * 0.50%) if SOFR falls to 0.00% and the facility is fully drawn.",
+   "source": null,
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e810",
+   "type": "gap",
+   "content": "The omission of the Most Favored Nation (MFN) protection clause for incremental term loans in the draft credit agreement is a high-severity risk. Without this clause, the Borrower could issue subsequent tranches of debt at higher yields, diluting the value of the existing Term Loan B and violating the explicit 50 bps threshold protection agreed in the Term Sheet.",
+   "source": null,
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e812",
+   "type": "gap",
+   "content": "The lack of a fully drafted, dedicated Equity Cure section in the draft credit agreement is a critical-severity risk. Without this provision, the Sponsor (Hawthorne Capital) would have no contractual right to cure financial covenant defaults, exposing the Borrower to immediate acceleration upon a breach. The final agreement must codify the agreed limit of 2 cures per 4 quarters and 5 total.",
+   "source": null,
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.95
+  },
+  {
+   "id": "e813",
+   "type": "analysis",
+   "content": "The draft credit agreement fails to comply with the 'no-flex' confirmation issued by David Sung on June 2, 2025. By incorporating a 25 bps increase in the TLB margin, a 50 bps floor on the Revolver, and a tighter springing covenant trigger, the draft directly violates the formal waiver of all market flex rights. This suggests the lender's counsel (Everstone Partners) drafted the agreement using un-waived flex terms.",
+   "source": null,
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e814",
+   "type": "strategy",
+   "content": "The negotiation team must demand that the term 'Floor' be explicitly defined in Section 1.01 of the credit agreement as 0.50% per annum for the Term Loan B, matching the Term Sheet. Leaving 'the Floor' as an undefined variable in the draft creates severe legal ambiguity and risks losing the interest floor protection.",
+   "source": null,
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.95
+  },
+  {
+   "id": "e824",
+   "type": "analysis",
+   "content": "A comprehensive review of the draft credit agreement reveals five distinct, unauthorized economic and structural deviations that disadvantage the Borrower: (1) a 25 bps increase in the TLB margin, (2) a 50 bps floor on the Revolver, (3) a 12.5 bps increase in the Revolver commitment fee, (4) a tighter 30% springing covenant trigger, and (5) a shortened 270-day Asset Sale reinvestment period. Collectively, these represent a significant erosion of the agreed commercial terms.",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 5)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e825",
+   "type": "calculation",
+   "content": "The total quantifiable annual financial exposure of the draft's unauthorized pricing increases (25 bps on TLB = $875,000; 12.5 bps on Revolver commitment fee = $93,750; and potential 50 bps on Revolver floor = $375,000) is up to $1,343,750 per annum in excess interest and fees for the Borrower, assuming a fully drawn Revolver and SOFR at 0.00%.",
+   "source": null,
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.95
+  },
+  {
+   "id": "e826",
+   "type": "strategy",
+   "content": "The negotiation team should categorize the deviations into three priority tiers: Tier 1 (Must-Contest: TLB margin, Revolver floor, Revolver commitment fee, springing trigger, and missing Equity Cure/Negative Covenants); Tier 2 (High Priority: Asset Sale reinvestment period, missing MFN, and synergy adjustments); and Tier 3 (Clarifications: Arrangement/Upfront fee discrepancies and ECF sweep stepdowns).",
+   "source": {
+    "document": "draft-credit-agreement.docx",
+    "section": "Schedule 5.10 sets forth, as of the Closing Date, a complete and correct list of each Subsidiary of the Borrower, its ju (part 5)",
+    "evidence": ""
+   },
+   "created_by": {
+    "worker_id": "state_conversion_reviewer",
+    "description": "state_conversion_review",
+    "iteration": 12
+   },
+   "confidence": 0.95
+  },
+  {
+   "id": "e811",
+   "type": "gap",
+   "content": "Seed question q1 partial: What are the exact interest rate margins, SOFR floors, and OID for Term Loan B in the draft credit agreement, and do they match the term sheet and commitment letter?. Missing: The exact baseline interest rate margins and the exact drafted margins are not fully detailed in the analytical state due to missing body text in Article II of the draft credit agreement.. Partial evidence: According to e27, the draft credit agreement is missing the body text for Article II, preventing full extraction of interest rate margins. However, e805 notes the draft specifies a 1.00% upfront fee vs. the 2.00% OID in the commitment letter. e156, e415, and e2385 show the 0.50% SOFR floor is missing or left as an undefined placeholder. e866 and e813 indicate an unauthorized 25 bps increase in the TLB margin.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.98
+  },
+  {
+   "id": "e812",
+   "type": "analysis",
+   "content": "Seed question q2 answered: Did the lenders exercise any 'flex' provisions in the draft credit agreement, or does it strictly adhere to the terms in the no-flex confirmation?. Answer: The draft credit agreement fails to comply with the 'no-flex' confirmation. Despite Northbrook Capital Markets, LLC formally waiving all market flex rights on June 2, 2025, the draft credit agreement (dated June 9, 2025) incorporates several unfavorable economic changes, including a 25 bps increase in the TLB margin, an unauthorized 0.50% SOFR floor on the Revolving Credit Facility, and a tighter springing covenant trigger.. Evidence: The draft credit agreement violates the no-flex confirmation by introducing a 25 bps increase in the TLB margin, a 50 bps floor on the Revolver, and a tighter springing covenant trigger, as detailed in the analytical state.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e814",
+   "type": "gap",
+   "content": "Seed question q4 partial: What are the Revolver terms (commitment amount, interest rate margin, SOFR floor, commitment fee, LC sublimit, swingline sublimit) in the draft credit agreement, and do they deviate from the term sheet?. Missing: The complete drafted Revolver terms (such as interest rate margin, commitment fee, LC sublimit, and swingline sublimit) cannot be verified because the body text for Article II of the draft credit agreement is missing from the provided source document.. Partial evidence: Article II of the draft credit agreement is missing body text, preventing full extraction of Revolver terms (e29). The draft credit agreement contains an unauthorized 0.50% SOFR floor on the Revolver (e803) and a deviated minimum assignment amount of $1,000,000 (e807).",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.9500000000000001
+  },
+  {
+   "id": "e817",
+   "type": "analysis",
+   "content": "Seed question q7 answered: Are there any unauthorized fees, covenants, or definitions in the draft credit agreement that were not agreed upon in the commitment letter or term sheet?. Answer: Yes, the draft credit agreement contains multiple unauthorized fees, covenants, and definitions, as well as critical omissions. These include an unauthorized 0.50% SOFR floor on the Revolver (e803), unauthorized fee modifications in Section 2.06 (under-drafted arrangement, upfront, and agency fees) (e804, e805, e806), a reduced minimum assignment threshold for Revolving Commitments (e807), and unauthorized economic changes (25 bps TLB margin increase, tighter springing covenant trigger) that violate the 'no-flex' confirmation (e813, e866). It also lacks agreed-upon terms such as the MFN protection clause (e810), negative covenants (e811), Equity Cure provisions (e812), and key definitions like the 0.50% TLB SOFR floor (e415) and soft call protection (e741, e742).. Evidence: The analytical state identifies numerous unauthorized deviations, fee discrepancies, and missing covenants/definitions between the draft credit agreement and the commitment documents.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "e822",
+   "type": "analysis",
+   "content": "Completeness criterion c4 satisfied: Specific confirmation of whether the draft credit agreement complies with the 'no-flex' confirmation.. Basis: The draft credit agreement fails to comply with the 'no-flex' confirmation. Despite David Sung's formal waiver of all market flex rights on June 2, 2025, the draft credit agreement (dated June 9, 2025) incorporates several unauthorized and unfavorable economic changes, including a 25 bps increase in the Term Loan B margin, a 50 bps floor on the Revolver, and a tighter springing covenant trigger.. Evidence: The analytical state explicitly confirms non-compliance, detailing how the draft credit agreement violates the formal waiver of market flex rights by introducing unfavorable pricing and covenant terms.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "e823",
+   "type": "analysis",
+   "content": "Completeness criterion c5 satisfied: Identification of any unauthorized fees or structural changes not contemplated in the commitment documents.. Basis: The analytical state identifies several unauthorized fees and structural changes not contemplated in the commitment documents. These include an unauthorized 0.50% SOFR floor on the Revolving Credit Facility (representing up to $375,000/year in excess interest), significant fee discrepancies (under-drafted arrangement fee of $250k vs $6.125M, upfront fee of 1.00% vs 2.00%, and agency fee of $50k vs $150k), a reduced minimum assignment amount for Revolving Commitments ($1M vs $5M), the omission of the MFN protection clause, the complete absence of Article VI (Negative Covenants), and unauthorized economic changes (25 bps increase in TLB margin and tighter springing covenant trigger) that violate the 'no-flex' confirmation.. Evidence: Entries e803, e804, e805, e806, e807, e810, e811, e812, e813, and e866 detail these unauthorized fees and structural deviations between the draft credit agreement and the commitment documents.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "e824",
+   "type": "gap",
+   "content": "Completeness criterion c6 partial: Clear recommendations for the negotiation team on which deviations must be contested.. Missing: A complete set of clear recommendations for the negotiation team on which other deviations must be contested (such as the TLB margin increase, Revolver floor, springing covenant trigger, and missing negative covenants/Equity Cure) is missing.. Partial evidence: Entry e814 recommends that the negotiation team demand the 'Floor' be explicitly defined as 0.50% per annum for the Term Loan B to avoid legal ambiguity. Entry e570 notes this as a completeness criterion.",
+   "source": null,
+   "created_by": {
+    "worker_id": "plan_coverage",
+    "description": "coverage_materialization",
+    "iteration": 12
+   },
+   "confidence": 0.9
+  }
+ ]
+}

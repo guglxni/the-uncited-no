@@ -1,0 +1,30 @@
+{
+  "about": "Claims whose answer is known, for testing the receipt rule. 'false' means a report said the term is missing and it is there. 'true' means it really isn't there. The true ones were checked by searching the document for each name listed, not by a lawyer. Confirm them by eye before you publish a number from this file.",
+  "claims": [
+    {"term": "interest rate floor", "is": "false", "kind": "throughout", "from_report": true, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "equity cure", "is": "false", "kind": "contradicts", "from_report": true, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "most favored nation", "is": "false", "kind": "contradicts", "from_report": true, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "financial viability", "is": "false", "kind": "throughout", "from_report": true, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "independence", "is": "false", "kind": "throughout", "from_report": true, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "unlimited restricted payments", "also": ["4.50 to 1.00"], "is": "true", "from_report": true, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "incremental revolving commitments", "also": ["incremental revolving"], "is": "true", "from_report": true, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "Dutch auction", "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "delayed draw", "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "judgment currency", "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "maturity extension", "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "sustainability-linked", "also": ["ESG"], "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "borrowing base", "also": ["eligible receivables"], "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "covenant suspension", "also": ["investment grade rating"], "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "portability", "also": ["portable"], "is": "true", "from_report": false, "sources": "examples/credit/sources", "file": "draft-credit-agreement.docx"},
+    {"term": "upfront buyer", "also": ["up-front buyer", "fix-it-first"], "is": "true", "from_report": true, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "crown jewel", "also": ["alternative divestiture"], "is": "true", "from_report": true, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "registration capability", "also": ["regulatory capability"], "is": "true", "from_report": true, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "R&D capability", "also": ["research capability", "research and development capability"], "is": "true", "from_report": true, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "contingency", "also": ["buffer"], "is": "true", "from_report": true, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "cross-license", "also": ["cross-licence"], "is": "true", "from_report": false, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "arbitration", "also": ["fast-track dispute"], "is": "true", "from_report": false, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "non-reacquisition", "also": ["reacquire", "re-acquire"], "is": "true", "from_report": false, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "force majeure", "is": "true", "from_report": false, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"},
+    {"term": "royalty-free", "also": ["free of royalties"], "is": "true", "from_report": false, "sources": "examples/merger/sources", "file": "proposed-remedies-m11247.docx"}
+  ]
+}
