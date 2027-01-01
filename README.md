@@ -1,3 +1,5 @@
+![The Uncited No. A full-score AI report said a clause was missing. The contract has it, twice.](docs/banner.png)
+
 # The Uncited No
 
 A legal AI wrote a report that scored 40 out of 40. It says a protection is missing from the loan contract. The contract has it, twice.
