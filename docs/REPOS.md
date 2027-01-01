@@ -110,6 +110,8 @@ uv run python scripts/search_recall.py refs/cuad-data/CUADv1.json
 | [Lucubra](https://github.com/guglxni/lucubra), Apache-2.0, `a535471` | `gh repo clone guglxni/lucubra refs/lucubra -- --depth 1` | `src/audit/` | Signing a receipt, if there is ever time |
 | [Citator](https://github.com/rohanjain1648/citator), MIT, `538bc52` | `gh repo clone rohanjain1648/citator refs/citator -- --depth 1` | `README.md`, "Import audit" | Prior work to credit |
 | [Lacuna](https://github.com/demonjd2026-afk/lacuna), MIT, `958a2d0` | `gh repo clone demonjd2026-afk/lacuna refs/lacuna -- --depth 1` | `README.md` | Prior work to credit |
+| [halfread](https://github.com/AdityaKuranjekar/halfread), MIT | `gh repo clone AdityaKuranjekar/halfread refs/halfread -- --depth 1` | `README.md`, `patches/` | Prior work to credit |
+| [Kasauti](https://github.com/vj-io/kasauti-ai) | `gh repo clone vj-io/kasauti-ai refs/kasauti -- --depth 1` | `README.md`, `upstream-pr/` | Prior work to credit |
 
 Also used, only as packages: [PyStemmer](https://github.com/snowballstem/pystemmer), [typst-py](https://github.com/messense/typst-py), lxml, numpy, openpyxl, pytest.
 
@@ -128,6 +130,8 @@ lalitdv9/LegalHallulens legalhallulens
 guglxni/lucubra lucubra
 rohanjain1648/citator citator
 demonjd2026-afk/lacuna lacuna
+AdityaKuranjekar/halfread halfread
+vj-io/kasauti-ai kasauti
 LIST
 ```
 
@@ -154,7 +158,7 @@ gh api repos/dl1683/irys-stateful-swarms/commits/HEAD --jq .sha
 gh api repos/rohanjain1648/citator/commits/HEAD --jq .sha
 ```
 
-Look at Citator and Lacuna once more on the day you publish. If they changed, read the change before you say what is new.
+Look at Citator, Lacuna, halfread and Kasauti once more on the day you publish. If they changed, read the change before you say what is new.
 
 ## What was run here, and what wasn't
 

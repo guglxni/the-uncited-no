@@ -161,6 +161,16 @@ def test_the_paper_refuses_gaps(tmp_path):
     assert "facts.json: repo" in str(stop.value) and "results.json" in str(stop.value)
 
 
+def test_without_a_count_the_paper_says_so(tmp_path):
+    (tmp_path / "paper").mkdir()
+    (tmp_path / "paper/facts.json").write_text('{"repo": "x", "count": "not finished", "marked_by": null, "minutes_per_claim": null}')
+    assert paper.gaps(tmp_path) == []
+    assert not any(c.isdigit() for c in paper.NO_COUNT)
+    (tmp_path / "study").mkdir()
+    (tmp_path / "study/results.json").write_text("{}")
+    assert "not finished" in paper.gaps(tmp_path)[0]
+
+
 def test_the_finding_never_adds_the_two_kinds():
     marks = [mark(str(i), f"r{i % 4}", f"t{i}", "false", "throughout" if i < 3 else "contradicts") if i < 5 else mark(str(i), f"r{i % 4}", f"t{i}", "true") for i in range(16)]
     said = paper.finding(stats.tally(marks))

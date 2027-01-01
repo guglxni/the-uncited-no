@@ -23,11 +23,24 @@ def finding(r: dict | None) -> str:
     return start + f"{w['x']} of the {w['n']} \u201cit\u2019s missing\u201d claims I checked were wrong throughout, and {more}."
 
 
+NO_COUNT = (
+    "Irys publishes example reports from its open source research system. Two of them call five terms missing "
+    "that the source documents contain. One of the two had full marks."
+)
+ONLY_WITH_A_COUNT = {"marked_by", "minutes_per_claim", "new_false_stopped", "checked_every_claim_myself"}
+
+
 def gaps(root: Path) -> list[str]:
-    """What the paper still needs."""
+    """What the paper still needs. Without a count, it must say so: "count": "not finished" in facts.json."""
     out = []
     facts = json.loads((root / "paper/facts.json").read_text())
-    out += [f"paper/facts.json: {k}" for k, v in facts.items() if v in (None, "", False)]
+    counted = facts.get("count") != "not finished"
+    out += [f"paper/facts.json: {k}" for k, v in facts.items()
+            if v in (None, "", False) and (counted or k not in ONLY_WITH_A_COUNT)]
+    if not counted:
+        if (root / "study/results.json").exists():
+            out.append('paper/facts.json still says the count is "not finished", and study/results.json exists')
+        return out
     if not (root / "study/results.json").exists():
         out.append("study/results.json (run: uv run uncited-no tally)")
     else:
@@ -57,6 +70,6 @@ def build(kind: str, draft: bool = False, root: Path | None = None) -> str:
     r = json.loads(results.read_text()) if results.exists() else None
     out = root / ("out/draft.pdf" if missing else "out/the-uncited-no.pdf")
     typst.compile(root / "paper/paper.typ", output=out, root=root,
-                  sys_inputs={"results": "yes" if r else "no", "finding": finding(r), "draft": "yes" if missing else "no"})
+                  sys_inputs={"results": "yes" if r else "no", "finding": finding(r) if r else NO_COUNT if not missing else "", "draft": "yes" if missing else "no"})
     size = out.stat().st_size / 1e6
     return f"Saved {out} ({size:.2f} MB; the form takes 5)" + (f"\n{len(missing)} gaps are marked in red." if missing else "")

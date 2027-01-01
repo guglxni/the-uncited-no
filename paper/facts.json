@@ -1,16 +1,17 @@
 {
-  "about": "Things only you know. Fill each null, then run: uv run uncited-no paper pdf. If you cut the test of AI tools, set tools_tested and tools_result to \"skip\".",
+  "about": "Things only you know. Fill each null, then run: uv run uncited-no paper pdf. If you cut the test of AI tools, set tools_tested and tools_result to \"skip\". While the count is open, \"count\" is \"not finished\"; take that line out once study/results.json is there.",
   "author": "Aaryan",
-  "published": null,
+  "published": "January 1, 2027",
   "repo": "https://github.com/guglxni/the-uncited-no",
-  "told_irys": null,
+  "told_irys": "December 31, 2026",
   "marked_by": "one person, with no legal training",
   "minutes_per_claim": null,
-  "tools_used": null,
-  "worked_well": null,
-  "worked_badly": null,
-  "tools_result": null,
+  "tools_used": "Claude, by Anthropic, did most of the work. It read rival entries and Irys’s code, found the five cases, checked each one against the source documents, wrote the free check and its tests, ran the lookup test, and drafted this paper. I chose this question from the ones it compared, and told Irys before publishing.",
+  "worked_well": "having it follow each wrong sentence back through the saved notes to the code, and having a test fail whenever a quote wasn’t word for word",
+  "worked_badly": "its first summaries were too strong. It said the report was wrong about three terms throughout, until a closer read showed that the report gets two of them right elsewhere. Its first account of the cause came from reading the code, and missed the main fault. Running the lookup showed it",
+  "tools_result": "skip",
   "new_false_stopped": null,
   "checked_every_claim_myself": null,
-  "tools_tested": null
+  "tools_tested": "skip",
+  "count": "not finished"
 }

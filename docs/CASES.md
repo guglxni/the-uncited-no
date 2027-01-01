@@ -8,9 +8,9 @@ They come from two reports in Irys's own repo. **They are from its open source r
 
 | # | The report says is missing | The document has it | Kind | Where it began |
 |---|---|---|---|---|
-| 1 | The 0.50% interest floor on the term loan | Section 1.01 "Floor", and again in 2.05(a) | **Wrong throughout** | Misread |
-| 2 | The equity cure right | Section 7.01(c) | Contradicts itself | Misread, then a note with no source |
-| 3 | The Most Favored Nation clause | Section 2.15(d) | Contradicts itself | Misread, then a note with no source |
+| 1 | The 0.50% interest floor on the term loan | Section 1.01 "Floor", and again in 2.05(a) | **Wrong throughout** | Misread on a second look |
+| 2 | The equity cure right | Section 7.01(c) | Contradicts itself | Misread on a second look, then a note with no source |
+| 3 | The Most Favored Nation clause | Section 2.15(d) | Contradicts itself | Misread on a second look, then a note with no source |
 | 4 | The buyer's financial resources | Paragraph 16(d) | **Wrong throughout** | Copied from a wrong spreadsheet |
 | 5 | The buyer's independence | Paragraph 16(c) | **Wrong throughout** | Copied from a wrong spreadsheet |
 
@@ -24,7 +24,7 @@ Cases 1 to 3: a credit agreement compared with its commitment papers, scored **4
 
 **And Section 2.05(a):** "For the avoidance of doubt, the Floor applicable to Term Loans is 0.50% per annum".
 
-**No correct statement anywhere** in the memo or the spreadsheet that came with it. Three saved notes had it right: e78, e403 and e27. More than ten said it was missing.
+**No correct statement anywhere** in the memo or the spreadsheet that came with it. Three saved notes had it right: e78, e403 and e27, all from the first reading. More than ten later ones said it was missing. [Why the second look failed](CAUSE.md#going-back-to-check-fails).
 
 **Why it still got full marks:** of the 40 marking points, one is about a floor, and it asks about the revolving loan. Nobody asks about the term loan.
 

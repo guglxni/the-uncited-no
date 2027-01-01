@@ -100,3 +100,4 @@ Every false claim, every unclear one and 20 true ones, after a break of at least
 
 | Date and time | Rule | Change | Why |
 |---|---|---|---|
+| Jan 1, 2027, 8 PM IST | None | No rule changed. The count wasn't finished by the contest deadline, and no marks are in the repo. The paper is published on the five known cases, with no rate. `paper.py` can now build without a count, and only if the paper says so | The rules need a person to judge each claim, and there wasn't time |

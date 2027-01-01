@@ -4,9 +4,9 @@ A legal AI wrote a report that scored 40 out of 40. It says a protection is miss
 
 ![The report's sentence beside the contract's own words](out/picture.png)
 
-When AI finds a clause, it can show you the line. When it says a clause is missing, there is no line to show, so the claim is easy to accept unchecked. This repo has a free check for that, the known cases, and a study of how often it happens.
+When AI finds a clause, it can show you the line. When it says a clause is missing, there is no line to show, so the claim is easy to accept unchecked. This repo has a free check for that, the known cases, and the plan for a count of how often it happens.
 
-**Status:** the check and the five known cases are done. The count from the sample isn't in yet. When it is, it will be in `study/results.json` and in the paper.
+**Status:** the check and the five known cases are done. The paper is in [out/the-uncited-no.pdf](out/the-uncited-no.pdf). The count from the sample wasn't finished by the contest deadline of Jan 1, 2027, so there is no rate. The [rules](docs/RULES.md), the 20 reports drawn and the 922 sentences to check are here for anyone who wants to finish it.
 
 ## Check your own report
 
@@ -57,7 +57,8 @@ Each quote is in [docs/CASES.md](docs/CASES.md). The reports come from Irys's op
 ## How it gets past a full score
 
 - The AI judge in this benchmark reads the report and a list of marking points. It never opens the contract.
-- In the open source system, a note that says "gap" is kept without a source. Other notes are dropped.
+- The system read the contract right the first time. When it went back to check, asking for "Section 1.01" returned one line of the contents page. No request could return the clause. See it with `scripts/lookup_test.py`.
+- A note that says "gap" is then kept without a source. Other notes are dropped.
 - The system had the right line in its own saved notes all five times. Nothing compared.
 
 Line numbers and commits: [docs/CAUSE.md](docs/CAUSE.md).

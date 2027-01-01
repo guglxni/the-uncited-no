@@ -20,6 +20,8 @@ Opened on Dec 30 or 31, 2026, unless it says otherwise. **Read** means the page 
 | The three papers and the method note | [PAPERS.md](PAPERS.md) | Read |
 | Citator, "Import audit" | [README](https://github.com/rohanjain1648/citator/blob/538bc5261e144ad05515a04b3da6c8adafb31b77/README.md) | Read |
 | Lacuna | [README](https://github.com/demonjd2026-afk/lacuna) | Read |
+| halfread, and its fix in Irys's code | [README](https://github.com/AdityaKuranjekar/halfread), [pull request 60](https://github.com/dl1683/irys-stateful-swarms/pull/60) | Read, the fix as code |
+| Kasauti, "Why it happened" | [README](https://github.com/vj-io/kasauti-ai) | Read |
 
 ## Data and tools
 

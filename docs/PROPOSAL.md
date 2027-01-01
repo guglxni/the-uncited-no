@@ -29,8 +29,10 @@ Grading doesn't help. In Harvey's public benchmark, an AI judge reads the report
 | Passing legal reports can hold serious errors | [Artificial Analysis](https://artificialanalysis.ai/articles/harvey-lab-aa-v1-1): over 60% of otherwise passing results |
 | Irys's saved notes for this same credit agreement hold wrong "missing" notes | [Citator](https://github.com/rohanjain1648/citator): 10 of 20 hand-checked notes contradict the document, and it says most of those call something missing that is there |
 | You can't quote a sentence that doesn't exist | [Lacuna](https://github.com/demonjd2026-afk/lacuna) |
+| "Not found" can mean that the AI never got the page, or searched the wrong word | [halfread](https://github.com/AdityaKuranjekar/halfread), with a tool that looks again and a fix merged into Irys's code |
+| Irys's index takes contents lines for sections, and readers then make things up | [Kasauti](https://github.com/vj-io/kasauti-ai) |
 
-**Ours:** following the error out of the notes and into finished reports that got full marks, counting it there, keeping "wrong throughout" apart from "contradicts itself", tracing where each began, and a receipt that code fills in, not a model.
+**Ours:** following the error out of the notes and into finished reports that got full marks, counting it there, keeping "wrong throughout" apart from "contradicts itself", tracing where each began, showing that Irys's lookup could not have returned any of the five terms, and a receipt that code fills in, not a model.
 
 If someone shows an earlier count of the same thing, credit it and change this page.
 

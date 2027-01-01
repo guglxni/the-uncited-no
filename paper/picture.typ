@@ -18,7 +18,7 @@
   block(height: 300pt, width: 100%, fill: bluebg, stroke: (left: 6pt + blue), inset: 24pt)[
     #text(fill: blue, weight: "bold", size: 22pt)[The contract says, in Section 1.01]
     #v(2pt)
-    #text(size: 32pt)[“Floor” means (a) with respect to Term Loans, *0.50% per annum* …”]
+    #text(size: 32pt)[“‘Floor’ means (a) with respect to Term Loans, *0.50% per annum* …”]
     #v(1fr)
     #text(size: 19pt, fill: soft)[Section 2.05(a) says it again.]
   ],
